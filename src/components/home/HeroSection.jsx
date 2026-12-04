@@ -72,9 +72,9 @@ export default function HeroSection() {
         <HandDrawnWheat className="pointer-events-none absolute top-10 left-6 hidden text-[#C58D49]/25 xl:block" />
         <CoffeeBeanAccent className="pointer-events-none absolute bottom-14 left-12 hidden text-[#6F4E37]/20 lg:block" />
 
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-10 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-16">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-16">
           {/* Editorial Left Column */}
-          <div className="relative z-10 lg:col-span-6">
+          <div className="relative z-10 min-w-0 w-full lg:col-span-6">
             <div className="hero-stagger inline-flex items-center gap-2 rounded-full border border-[#E8D8C4] bg-[#FAF5EB] px-4 py-1.5">
               <span className="h-2 w-2 rounded-full bg-[#C58D49]" />
               <span className="font-nav text-[11px] font-semibold uppercase tracking-[0.22em] text-[#6F4E37]">
@@ -115,7 +115,7 @@ export default function HeroSection() {
             </div>
 
             {/* Secondary Quick Links */}
-            <div className="hero-stagger mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#E8D8C4] pt-5 font-nav text-xs font-semibold uppercase tracking-wider text-[#6F4E37]">
+            <div className="hero-stagger mt-7 flex flex-wrap items-center gap-x-5 gap-y-2.5 border-t border-[#E8D8C4] pt-5 font-nav text-xs font-semibold uppercase tracking-wider text-[#6F4E37]">
               <Link
                 to="/breakfast"
                 className="inline-flex items-center gap-1.5 transition-colors hover:text-[#C58D49]"
@@ -141,11 +141,12 @@ export default function HeroSection() {
           </div>
 
           {/* Photographic Right Column — Hero Slider */}
-          <div className="relative lg:col-span-6">
-            <div className="relative overflow-hidden rounded-[2rem] border border-[#E8D8C4] bg-[#302018] shadow-2xl aspect-[4/3] sm:aspect-[16/12]">
+          <div className="relative min-w-0 w-full lg:col-span-6">
+            <div className="relative w-full overflow-hidden rounded-[2rem] border border-[#E8D8C4] bg-[#302018] shadow-2xl aspect-[4/3] sm:aspect-[16/12]">
               <Swiper
                 modules={[Autoplay, EffectFade, Pagination]}
                 effect="fade"
+                fadeEffect={{ crossFade: true }}
                 speed={850}
                 autoplay={
                   prefersReduced
@@ -153,12 +154,12 @@ export default function HeroSection() {
                     : { delay: 4200, disableOnInteraction: false }
                 }
                 pagination={{ clickable: true }}
-                loop
+                rewind
                 onSlideChange={(swiper) => setActiveIndex(swiper.realIndex)}
-                className="h-full w-full"
+                className="!absolute inset-0 h-full w-full"
               >
                 {heroSlides.map((slide, idx) => (
-                  <SwiperSlide key={slide.id} className="relative h-full w-full overflow-hidden">
+                  <SwiperSlide key={slide.id} className="relative !h-full !w-full overflow-hidden">
                     <div
                       className={`h-full w-full transition-transform duration-[4800ms] ease-out ${
                         !prefersReduced && activeIndex === idx ? 'scale-105' : 'scale-100'
@@ -172,7 +173,7 @@ export default function HeroSection() {
                       />
                     </div>
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#302018]/70 via-transparent to-transparent" />
-                    <div className="pointer-events-none absolute bottom-5 left-5 rounded-full border border-[#FFF8EE]/25 bg-[#302018]/75 px-4 py-1.5 backdrop-blur-sm">
+                    <div className="pointer-events-none absolute bottom-4 left-4 rounded-full border border-[#FFF8EE]/25 bg-[#302018]/75 px-3.5 py-1 backdrop-blur-sm sm:bottom-5 sm:left-5 sm:px-4 sm:py-1.5">
                       <span className="font-nav text-xs font-semibold tracking-wider text-[#FFF8EE]">
                         {slide.label}
                       </span>

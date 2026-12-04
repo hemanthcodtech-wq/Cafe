@@ -38,7 +38,7 @@ export default function PizzaSizeSelector() {
                 role="radio"
                 aria-checked={active}
                 onClick={() => setSelectedSize(size.id)}
-                className={`relative rounded-full px-5 py-2 font-nav text-xs font-semibold transition-colors sm:text-sm ${
+                className={`relative rounded-full px-3.5 py-2 font-nav text-[11px] font-semibold transition-colors sm:px-5 sm:text-sm ${
                   active ? 'text-[#FFFFFF]' : 'text-[#E8D8C4] hover:text-[#FFF8EE]'
                 }`}
               >
@@ -110,27 +110,27 @@ export default function PizzaSizeSelector() {
 
       {/* Complete Comparison Table (Medium 12-inch & Large 15-inch; Garlic Bread without Large price) */}
       <div className="overflow-hidden rounded-3xl border border-[#FFF8EE]/15 bg-[#3a271d]">
-        <div className="grid grid-cols-[1fr_auto_auto] gap-4 border-b border-[#FFF8EE]/15 bg-[#302018] px-5 py-3.5 font-nav text-xs font-semibold uppercase tracking-wider text-[#C58D49] sm:px-6">
+        <div className="grid grid-cols-[1fr_auto_auto] gap-2 border-b border-[#FFF8EE]/15 bg-[#302018] px-4 py-3.5 font-nav text-[11px] font-semibold uppercase tracking-wider text-[#C58D49] sm:gap-4 sm:px-6 sm:text-xs">
           <span>Complete Pizza Price Guide</span>
-          <span className="w-24 text-right">Medium 12"</span>
-          <span className="w-24 text-right">Large 15"</span>
+          <span className="w-18 text-right sm:w-24">Med 12"</span>
+          <span className="w-18 text-right sm:w-24">Large 15"</span>
         </div>
         <ul className="divide-y divide-[#FFF8EE]/10">
           {pizzaItems.map((item) => (
             <li
               key={item.id}
-              className="grid grid-cols-[1fr_auto_auto] items-center gap-4 px-5 py-3.5 text-sm sm:px-6 sm:text-base"
+              className="grid grid-cols-[1fr_auto_auto] items-center gap-2 px-4 py-3.5 text-sm sm:gap-4 sm:px-6 sm:text-base"
             >
-              <span className="font-body font-medium text-[#FFF8EE]">{item.name}</span>
+              <span className="min-w-0 font-body font-medium text-[#FFF8EE]">{item.name}</span>
               <span
-                className={`w-24 text-right font-body font-semibold tabular-nums ${
+                className={`w-18 text-right font-body font-semibold tabular-nums sm:w-24 ${
                   selectedSize === 'medium' ? 'text-[#C58D49]' : 'text-[#FFF8EE]'
                 }`}
               >
                 {formatPrice(item.mediumPrice)}
               </span>
               <span
-                className={`w-24 text-right font-body font-semibold tabular-nums ${
+                className={`w-18 text-right font-body font-semibold tabular-nums sm:w-24 ${
                   item.largePrice === null
                     ? 'text-[#E8D8C4]/45'
                     : selectedSize === 'large'

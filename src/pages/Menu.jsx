@@ -100,7 +100,7 @@ export default function Menu() {
       </section>
 
       {/* Sticky Search & Category Navigation */}
-      <div className="sticky top-[65px] z-30 border-b border-[#E8D8C4] bg-[#FAF5EB]/95 py-3.5 backdrop-blur-md">
+      <div className="sticky top-[64px] z-30 border-b border-[#E8D8C4] bg-[#FAF5EB]/95 py-3.5 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 sm:px-6 lg:flex-row lg:items-center lg:px-8">
           <div className="w-full lg:w-80 shrink-0">
             <MenuSearch value={searchTerm} onChange={setSearchTerm} />

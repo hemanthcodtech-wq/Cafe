@@ -143,7 +143,7 @@ export default function CafeMenu() {
       </section>
 
       {/* Sticky Category Filter Bar */}
-      <div className="sticky top-[65px] z-30 border-b border-[#E8D8C4] bg-[#FAF5EB]/95 py-3.5 backdrop-blur-md">
+      <div className="sticky top-[64px] z-30 border-b border-[#E8D8C4] bg-[#FAF5EB]/95 py-3.5 backdrop-blur-md">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <MenuFilters
             categories={cafeCategories}

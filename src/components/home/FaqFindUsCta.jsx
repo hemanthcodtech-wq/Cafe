@@ -32,20 +32,20 @@ export default function FaqFindUsCta() {
             showDivider
           />
 
-          <div className="mt-12 grid gap-8 lg:grid-cols-12">
+          <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12">
             {/* Map Embed */}
-            <div className="overflow-hidden rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] shadow-sm lg:col-span-6 min-h-[360px]">
+            <div className="min-w-0 overflow-hidden rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] shadow-sm lg:col-span-6 min-h-[320px] sm:min-h-[360px]">
               <iframe
                 title="Cummins Café Google Maps Location"
                 src={businessData.maps.embedUrl}
-                className="h-full min-h-[360px] w-full border-0"
+                className="h-full min-h-[320px] sm:min-h-[360px] w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
 
             {/* Address, Contact & Trading Hours */}
-            <div className="flex flex-col justify-between gap-6 lg:col-span-6">
+            <div className="flex min-w-0 flex-col justify-between gap-6 lg:col-span-6">
               <div className="rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-6 shadow-xs sm:p-7">
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div className="flex items-start gap-3">

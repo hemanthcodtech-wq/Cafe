@@ -59,10 +59,9 @@ export default function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full transition-shadow duration-300">
-        {/* Top Information Bar */}
-        <div className="bg-[#302018] text-[#FFF8EE]">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-1.5 px-4 py-2 text-xs sm:px-6 lg:px-8">
+      {/* Top Information Bar */}
+      <div className="bg-[#302018] text-[#FFF8EE]">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-1.5 px-4 py-2 text-[11px] sm:px-6 sm:text-xs lg:px-8">
             <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
               <a
                 href={businessData.maps.directionsUrl}
@@ -123,9 +122,9 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Main Navigation Bar */}
-        <div
-          className={`border-b transition-all duration-300 ${
+        {/* Main Sticky Navigation Bar */}
+        <header
+          className={`sticky top-0 z-50 w-full border-b transition-all duration-300 ${
             scrolled
               ? 'border-[#E8D8C4] bg-[#FFF8EE]/95 shadow-md backdrop-blur-md'
               : 'border-[#E8D8C4]/70 bg-[#FFF8EE]'
@@ -375,8 +374,7 @@ export default function Header() {
               </button>
             </div>
           </div>
-        </div>
-      </header>
+        </header>
 
       <MobileMenu isOpen={mobileOpen} onClose={() => setMobileOpenForPath(null)} />
     </>

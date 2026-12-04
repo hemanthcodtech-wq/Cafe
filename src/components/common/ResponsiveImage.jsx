@@ -12,7 +12,7 @@ export default function ResponsiveImage({
   const resolvedAlt = alt || image.alt || 'Cummins Café dish';
 
   return (
-    <picture className={className}>
+    <picture className={`block h-full w-full ${className}`}>
       {image.avif && <source type="image/avif" srcSet={image.avif} sizes={sizes} />}
       {image.webp1200 && (
         <source
@@ -27,7 +27,7 @@ export default function ResponsiveImage({
         loading={eager ? 'eager' : 'lazy'}
         decoding={eager ? 'sync' : 'async'}
         {...(fetchPriority ? { fetchPriority } : {})}
-        className={`h-full w-full object-cover ${imgClassName}`}
+        className={`block h-full w-full object-cover ${imgClassName}`}
       />
     </picture>
   );

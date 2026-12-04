@@ -12,9 +12,9 @@ export default function StoryAndCategories() {
     <>
       {/* Section 5 — Welcome to Cummins Café */}
       <section className="bg-[#FAF5EB] py-16 sm:py-20 lg:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           {/* Overlapping Image Layout */}
-          <div className="relative lg:col-span-6">
+          <div className="relative min-w-0 lg:col-span-6">
             <RevealImage className="relative z-10 w-[86%] overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.cafeInterior}
@@ -34,7 +34,7 @@ export default function StoryAndCategories() {
           </div>
 
           {/* Story Content */}
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <SectionHeading
               align="left"
               eyebrow="Your Local Country Café"

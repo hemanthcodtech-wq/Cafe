@@ -102,12 +102,12 @@ export default function Contact() {
 
       {/* Contact Form & Trading Hours / Map */}
       <section className="bg-[#FAF5EB] py-12 sm:py-16">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-7">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="min-w-0 lg:col-span-7">
             <ContactForm />
           </div>
 
-          <div className="space-y-6 lg:col-span-5">
+          <div className="min-w-0 space-y-6 lg:col-span-5">
             <TradingHoursCard />
 
             <div className="overflow-hidden rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] shadow-sm">

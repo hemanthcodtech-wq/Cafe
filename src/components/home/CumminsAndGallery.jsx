@@ -44,8 +44,8 @@ export default function CumminsAndGallery() {
     <>
       {/* Section 13 — About Cummins */}
       <section className="bg-[#FAF5EB] py-16 sm:py-20 lg:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="min-w-0 lg:col-span-6">
             <SectionHeading
               align="left"
               eyebrow="Eyre Peninsula, South Australia"
@@ -70,7 +70,7 @@ export default function CumminsAndGallery() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[16/11]">
               <ResponsiveImage
                 image={cafeImages.eyrePeninsula}

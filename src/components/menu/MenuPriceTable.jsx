@@ -10,31 +10,31 @@ export default function MenuPriceTable({ items = [], dark = false }) {
       }`}
     >
       <div
-        className={`grid grid-cols-[1fr_auto_auto] gap-4 border-b px-5 py-3.5 font-nav text-xs font-semibold uppercase tracking-wider sm:px-6 ${
+        className={`grid grid-cols-[1fr_auto_auto] gap-2.5 border-b px-4 py-3.5 font-nav text-[11px] font-semibold uppercase tracking-wider sm:gap-4 sm:px-6 sm:text-xs ${
           dark
             ? 'border-[#FFF8EE]/15 bg-[#302018] text-[#C58D49]'
             : 'border-[#E8D8C4] bg-[#FAF5EB] text-[#6F4E37]'
         }`}
       >
         <span>Drink</span>
-        <span className="w-20 text-right">Regular</span>
-        <span className="w-20 text-right">Large</span>
+        <span className="w-16 text-right sm:w-20">Regular</span>
+        <span className="w-16 text-right sm:w-20">Large</span>
       </div>
 
       <ul className={`divide-y ${dark ? 'divide-[#FFF8EE]/10' : 'divide-[#E8D8C4]/70'}`}>
         {items.map((item) => (
           <li
             key={item.id}
-            className={`grid grid-cols-[1fr_auto_auto] items-center gap-4 px-5 py-3.5 transition-colors sm:px-6 ${
+            className={`grid grid-cols-[1fr_auto_auto] items-center gap-2.5 px-4 py-3.5 transition-colors sm:gap-4 sm:px-6 ${
               dark ? 'hover:bg-[#FFF8EE]/5' : 'hover:bg-[#FAF5EB]/70'
             }`}
           >
-            <span className="font-body text-base font-medium">{item.name}</span>
-            <span className="w-20 text-right font-body text-base font-semibold tabular-nums">
+            <span className="min-w-0 font-body text-sm font-medium sm:text-base">{item.name}</span>
+            <span className="w-16 text-right font-body text-sm font-semibold tabular-nums sm:w-20 sm:text-base">
               {formatPrice(item.regularPrice)}
             </span>
             <span
-              className={`w-20 text-right font-body text-base font-semibold tabular-nums ${
+              className={`w-16 text-right font-body text-sm font-semibold tabular-nums sm:w-20 sm:text-base ${
                 item.largePrice === null ? 'opacity-50' : ''
               }`}
             >

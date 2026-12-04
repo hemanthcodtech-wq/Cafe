@@ -53,8 +53,8 @@ export default function PizzaBannerAndBakery() {
           <path d="M130 12v236M12 130h236M46 46l168 168M214 46L46 214" stroke="currentColor" strokeWidth="1" />
         </svg>
 
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6">
+        <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="min-w-0 lg:col-span-6">
             <p className="font-nav text-xs font-semibold uppercase tracking-[0.24em] text-[#C58D49]">
               Wednesday to Sunday
             </p>
@@ -105,7 +105,7 @@ export default function PizzaBannerAndBakery() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <RevealImage className="overflow-hidden rounded-[2rem] border border-[#C58D49]/35 shadow-2xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.supremePizza}
@@ -118,8 +118,8 @@ export default function PizzaBannerAndBakery() {
 
       {/* Section 10 — Bakery Favourites */}
       <section className="bg-[#FFF8EE] py-16 sm:py-20 lg:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="min-w-0 lg:col-span-6">
             <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.bakeryPies}
@@ -128,7 +128,7 @@ export default function PizzaBannerAndBakery() {
             </RevealImage>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <SectionHeading
               align="left"
               eyebrow="Pies, Pasties & Bakery"

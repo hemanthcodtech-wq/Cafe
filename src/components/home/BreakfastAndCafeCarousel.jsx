@@ -68,8 +68,8 @@ export default function BreakfastAndCafeCarousel() {
     <>
       {/* Section 7 — All Day Breakfast */}
       <section className="bg-[#FAF5EB] py-16 sm:py-20 lg:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="order-2 lg:order-1 lg:col-span-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="order-2 min-w-0 lg:order-1 lg:col-span-6">
             <SectionHeading
               align="left"
               eyebrow="All Day Breakfast"
@@ -100,7 +100,7 @@ export default function BreakfastAndCafeCarousel() {
             </div>
           </div>
 
-          <div className="order-1 lg:order-2 lg:col-span-6">
+          <div className="order-1 min-w-0 lg:order-2 lg:col-span-6">
             <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.bigCountryBreakfast}
@@ -126,7 +126,7 @@ export default function BreakfastAndCafeCarousel() {
             </MagneticButton>
           </div>
 
-          <div className="mt-10" data-cursor="DRAG">
+          <div className="mt-10 min-w-0 w-full overflow-hidden" data-cursor="DRAG">
             <Swiper
               modules={[Navigation, Pagination]}
               spaceBetween={20}

@@ -109,8 +109,8 @@ export default function CoffeeAndPromise() {
           <CoffeeBeanAccent className="h-9 w-9 rotate-45" />
         </div>
 
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="min-w-0 lg:col-span-6">
             <div className="mb-3 flex items-center gap-2">
               <CoffeeSteam className="h-9 w-9" tone="gold" />
               <span className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#6F4E37]">
@@ -157,7 +157,7 @@ export default function CoffeeAndPromise() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <div className="relative">
               <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
                 <ResponsiveImage
