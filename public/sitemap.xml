@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://cumminscafe.com.au/</loc><priority>1.0</priority></url>
+  <url><loc>https://cumminscafe.com.au/about</loc><priority>0.8</priority></url>
+  <url><loc>https://cumminscafe.com.au/about-cummins</loc><priority>0.8</priority></url>
+  <url><loc>https://cumminscafe.com.au/menu</loc><priority>0.95</priority></url>
+  <url><loc>https://cumminscafe.com.au/breakfast</loc><priority>0.9</priority></url>
+  <url><loc>https://cumminscafe.com.au/cafe-menu</loc><priority>0.9</priority></url>
+  <url><loc>https://cumminscafe.com.au/bakery</loc><priority>0.85</priority></url>
+  <url><loc>https://cumminscafe.com.au/coffee-drinks</loc><priority>0.85</priority></url>
+  <url><loc>https://cumminscafe.com.au/pizza-menu</loc><priority>0.9</priority></url>
+  <url><loc>https://cumminscafe.com.au/gallery</loc><priority>0.8</priority></url>
+  <url><loc>https://cumminscafe.com.au/contact</loc><priority>0.85</priority></url>
+  <url><loc>https://cumminscafe.com.au/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://cumminscafe.com.au/terms-and-conditions</loc><priority>0.3</priority></url>
+</urlset>

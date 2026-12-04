@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-primary: #FFF8EE;
+  --color-cream-secondary: #FAF5EB;
+  --color-coffee-brown: #6F4E37;
+  --color-dark-chocolate: #302018;
+  --color-caramel-gold: #C58D49;
+  --color-warm-beige: #E8D8C4;
+  --color-pure-white: #FFFFFF;
+  --color-muted-text: #78695D;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-nav: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer base {
+  :root {
+    --bg-primary: #FFF8EE;
+    --bg-secondary: #FAF5EB;
+    --coffee-brown: #6F4E37;
+    --dark-chocolate: #302018;
+    --caramel-gold: #C58D49;
+    --warm-beige: #E8D8C4;
+    --muted-text: #78695D;
+  }
+
+  html {
+    background-color: #FFF8EE;
+    color: #302018;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #FFF8EE;
+    color: #302018;
+    font-family: var(--font-body);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: #302018;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #C58D49;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle natural paper grain overlay */
+.paper-texture {
+  background-image: radial-gradient(rgba(111, 78, 55, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(197, 141, 73, 0.035) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Organic curved mask variants */
+.mask-arch {
+  border-radius: 9999px 9999px 1.75rem 1.75rem;
+}
+
+.mask-organic {
+  border-radius: 58% 42% 48% 52% / 44% 52% 48% 56%;
+}
+
+/* Marquee animation */
+@keyframes cafe-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: cafe-marquee 34s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal category rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom cursor hiding on fine pointer devices when enabled */
+@media (hover: hover) and (pointer: fine) {
+  body.has-custom-cursor,
+  body.has-custom-cursor a,
+  body.has-custom-cursor button {
+    cursor: none;
+  }
+}
+
+/* Animated nav link underline */
+.nav-underline {
+  position: relative;
+}
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: #C58D49;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-underline:hover::after,
+.nav-underline[data-active="true"]::after {
+  transform: scaleX(1);
+}
