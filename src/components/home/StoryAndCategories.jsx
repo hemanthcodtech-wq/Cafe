@@ -71,7 +71,7 @@ export default function StoryAndCategories() {
           <SectionHeading
             eyebrow="Explore Our Menu"
             title="Something Delicious for Everyone"
-            description="Browse all thirteen menu categories prepared fresh for dine-in and takeaway."
+            description="Browse our full range of menu categories prepared fresh for dine-in and takeaway."
             showDivider
           />
 

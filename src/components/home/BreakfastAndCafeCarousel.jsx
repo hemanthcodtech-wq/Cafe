@@ -44,6 +44,18 @@ const cafeFavouriteSlides = [
     to: '/cafe-menu#hot-meals-schnitzel',
   },
   {
+    title: 'Pasta Menu',
+    subtitle: 'Spaghetti Bolognese, Napolitana & Chicken Alfredo',
+    image: cafeImages.creamyPenne,
+    to: '/cafe-menu#pasta-menu',
+  },
+  {
+    title: 'Indian Specials',
+    subtitle: 'Butter Chicken, Tikka Masala, Rogan Josh, Vindaloo & Rice',
+    image: cafeImages.tomatoCurry,
+    to: '/cafe-menu#indian-specials',
+  },
+  {
     title: 'Seafood',
     subtitle: 'Fish & Chips, Calamari & Seafood Basket',
     image: cafeImages.fishAndChips,

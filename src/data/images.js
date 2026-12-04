@@ -62,6 +62,14 @@ import eyreAvif from '../assets/gallery/eyre-peninsula-country-1200.avif';
 import eyreWebp from '../assets/gallery/eyre-peninsula-country-1200.webp';
 import eyreSmall from '../assets/gallery/eyre-peninsula-country-640.webp';
 
+import tomatoCurryAvif from '../assets/gallery/client/gal-05-tomato-curry-1200.avif';
+import tomatoCurryWebp from '../assets/gallery/client/gal-05-tomato-curry-1200.webp';
+import tomatoCurrySmall from '../assets/gallery/client/gal-05-tomato-curry-640.webp';
+
+import creamyPenneAvif from '../assets/gallery/client/gal-12-creamy-penne-1200.avif';
+import creamyPenneWebp from '../assets/gallery/client/gal-12-creamy-penne-1200.webp';
+import creamyPenneSmall from '../assets/gallery/client/gal-12-creamy-penne-640.webp';
+
 export const cafeImages = {
   bigCountryBreakfast: {
     avif: bigCountryAvif,
@@ -174,5 +182,19 @@ export const cafeImages = {
     webp640: eyreSmall,
     alt: 'Golden Australian agricultural wheat country under wide skies, illustrative of the Eyre Peninsula region',
     isTemporary: true,
+  },
+  tomatoCurry: {
+    avif: tomatoCurryAvif,
+    webp1200: tomatoCurryWebp,
+    webp640: tomatoCurrySmall,
+    alt: 'Rich Indian curry served with steamed rice at Cummins Café',
+    isTemporary: false,
+  },
+  creamyPenne: {
+    avif: creamyPenneAvif,
+    webp1200: creamyPenneWebp,
+    webp640: creamyPenneSmall,
+    alt: 'Freshly prepared penne pasta at Cummins Café',
+    isTemporary: false,
   },
 };

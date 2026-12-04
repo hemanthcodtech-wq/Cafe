@@ -18,6 +18,8 @@ const CAFE_CATEGORY_IDS = [
   'burgers',
   'wraps-rolls',
   'hot-meals-schnitzel',
+  'pasta-menu',
+  'indian-specials',
   'fish-seafood',
   'yiros-ab',
   'hot-chips-sides',
@@ -57,8 +59,8 @@ export default function CafeMenu() {
 
       {/* Hero */}
       <section className="paper-texture border-b border-[#E8D8C4] bg-[#FFF8EE] py-14 sm:py-18">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="min-w-0 lg:col-span-6">
             <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
               Cummins Café Kitchen
             </p>
@@ -82,7 +84,7 @@ export default function CafeMenu() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.lotBeefBurger}

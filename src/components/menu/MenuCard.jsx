@@ -4,7 +4,9 @@ export default function MenuCard({ item, className = '' }) {
   return (
     <div
       data-cursor="MENU"
-      className={`group flex items-center justify-between gap-4 rounded-2xl border border-[#E8D8C4] bg-[#FFFFFF] px-5 py-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C58D49] hover:shadow-md ${className}`}
+      className={`group flex justify-between gap-4 rounded-2xl border border-[#E8D8C4] bg-[#FFFFFF] px-5 py-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C58D49] hover:shadow-md ${
+        item.note ? 'items-start' : 'items-center'
+      } ${className}`}
     >
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-2">
@@ -18,7 +20,7 @@ export default function MenuCard({ item, className = '' }) {
           )}
         </div>
         {item.note && (
-          <p className="mt-1 text-xs text-[#78695D]">{item.note}</p>
+          <p className="mt-1 text-xs leading-relaxed text-[#78695D]">{item.note}</p>
         )}
       </div>
 

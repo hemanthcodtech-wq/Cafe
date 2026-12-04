@@ -1,14 +1,6 @@
-import gal01Avif from '../assets/gallery/client/gal-01-rice-bowls-1200.avif';
-import gal01Webp from '../assets/gallery/client/gal-01-rice-bowls-1200.webp';
-import gal01Small from '../assets/gallery/client/gal-01-rice-bowls-640.webp';
-
 import gal02Avif from '../assets/gallery/client/gal-02-supreme-pizza-1200.avif';
 import gal02Webp from '../assets/gallery/client/gal-02-supreme-pizza-1200.webp';
 import gal02Small from '../assets/gallery/client/gal-02-supreme-pizza-640.webp';
-
-import gal03Avif from '../assets/gallery/client/gal-03-pasta-bake-1200.avif';
-import gal03Webp from '../assets/gallery/client/gal-03-pasta-bake-1200.webp';
-import gal03Small from '../assets/gallery/client/gal-03-pasta-bake-640.webp';
 
 import gal04Avif from '../assets/gallery/client/gal-04-chicken-parmigiana-1200.avif';
 import gal04Webp from '../assets/gallery/client/gal-04-chicken-parmigiana-1200.webp';
@@ -58,10 +50,6 @@ import gal15Avif from '../assets/gallery/client/gal-15-burger-onion-rings-1200.a
 import gal15Webp from '../assets/gallery/client/gal-15-burger-onion-rings-1200.webp';
 import gal15Small from '../assets/gallery/client/gal-15-burger-onion-rings-640.webp';
 
-import gal16Avif from '../assets/gallery/client/gal-16-chicken-salad-bowls-1200.avif';
-import gal16Webp from '../assets/gallery/client/gal-16-chicken-salad-bowls-1200.webp';
-import gal16Small from '../assets/gallery/client/gal-16-chicken-salad-bowls-640.webp';
-
 import gal17Avif from '../assets/gallery/client/gal-17-fruit-cheese-platter-1200.avif';
 import gal17Webp from '../assets/gallery/client/gal-17-fruit-cheese-platter-1200.webp';
 import gal17Small from '../assets/gallery/client/gal-17-fruit-cheese-platter-640.webp';
@@ -89,10 +77,6 @@ import gal22Small from '../assets/gallery/client/gal-22-pie-floater-640.webp';
 import gal23Avif from '../assets/gallery/client/gal-23-chicken-veg-soup-1200.avif';
 import gal23Webp from '../assets/gallery/client/gal-23-chicken-veg-soup-1200.webp';
 import gal23Small from '../assets/gallery/client/gal-23-chicken-veg-soup-640.webp';
-
-import gal24Avif from '../assets/gallery/client/gal-24-coleslaw-bowls-1200.avif';
-import gal24Webp from '../assets/gallery/client/gal-24-coleslaw-bowls-1200.webp';
-import gal24Small from '../assets/gallery/client/gal-24-coleslaw-bowls-640.webp';
 
 import gal25Avif from '../assets/gallery/client/gal-25-spiced-curry-rice-1200.avif';
 import gal25Webp from '../assets/gallery/client/gal-25-spiced-curry-rice-1200.webp';
@@ -328,19 +312,6 @@ export const galleryItems = [
     },
   },
   {
-    id: 'gal-pasta-bake',
-    title: 'Takeaway Pasta Bake Packs',
-    category: 'Café Meals',
-    aspect: 'tall',
-    caption: 'Ready-to-enjoy takeaway pasta bakes topped with melted cheese.',
-    image: {
-      avif: gal03Avif,
-      webp1200: gal03Webp,
-      webp640: gal03Small,
-      alt: 'Takeaway pasta bake containers topped with cheese',
-    },
-  },
-  {
     id: 'gal-spiced-curry-rice',
     title: 'Spiced Chicken Curry with Rice',
     category: 'Café Meals',
@@ -377,19 +348,6 @@ export const galleryItems = [
       webp1200: gal05Webp,
       webp640: gal05Small,
       alt: 'Rich tomato curry served with fresh coriander and rice',
-    },
-  },
-  {
-    id: 'gal-chicken-salad-bowls',
-    title: 'Fresh Chicken Salad Bowls',
-    category: 'Café Meals',
-    aspect: 'tall',
-    caption: 'Crisp takeaway salad bowls with sliced chicken, egg, carrot and cheese.',
-    image: {
-      avif: gal16Avif,
-      webp1200: gal16Webp,
-      webp640: gal16Small,
-      alt: 'Fresh takeaway chicken salad bowls at Cummins Café',
     },
   },
   {
@@ -432,19 +390,6 @@ export const galleryItems = [
     },
   },
   {
-    id: 'gal-rice-bowls',
-    title: 'Takeaway Vegetable Rice Bowls',
-    category: 'Café Meals',
-    aspect: 'tall',
-    caption: 'Freshly packed vegetable rice bowls ready for grab-and-go convenience.',
-    image: {
-      avif: gal01Avif,
-      webp1200: gal01Webp,
-      webp640: gal01Small,
-      alt: 'Takeaway spiced vegetable rice bowls at Cummins Café',
-    },
-  },
-  {
     id: 'gal-chicken-veg-soup',
     title: 'Hearty Chicken & Vegetable Soup',
     category: 'Café Meals',
@@ -455,19 +400,6 @@ export const galleryItems = [
       webp1200: gal23Webp,
       webp640: gal23Small,
       alt: 'Hot chicken and vegetable soup prepared in the café kitchen',
-    },
-  },
-  {
-    id: 'gal-coleslaw-bowls',
-    title: 'Freshly Made Coleslaw Bowls',
-    category: 'Café Meals',
-    aspect: 'tall',
-    caption: 'Crisp shredded cabbage and carrot coleslaw packed fresh daily.',
-    image: {
-      avif: gal24Avif,
-      webp1200: gal24Webp,
-      webp640: gal24Small,
-      alt: 'Freshly prepared takeaway coleslaw bowls',
     },
   },
 ];
