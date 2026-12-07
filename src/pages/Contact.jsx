@@ -22,20 +22,20 @@ export default function Contact() {
       />
 
       {/* Hero */}
-      <section className="paper-texture border-b border-[#E8D8C4] bg-[#FFF8EE] py-12 sm:py-16">
+      <section className="paper-texture border-b border-[#DCE2D8] bg-[#FAF7F0] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+          <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
             Contact Cummins Café
           </p>
           <RevealText
             as="h1"
             immediate
-            className="mt-2 font-display font-bold leading-[1.1] text-[#302018]"
+            className="mt-2 font-display font-bold leading-[1.1] text-[#183D32]"
             style={{ fontSize: 'clamp(2.2rem, 4.2vw, 3.5rem)' }}
           >
             We&apos;d Love to Hear From You!
           </RevealText>
-          <p className="mt-4 max-w-2xl font-body text-base leading-relaxed text-[#78695D] sm:text-lg">
+          <p className="mt-4 max-w-2xl font-body text-base leading-relaxed text-[#657068] sm:text-lg">
             Have a question about our menu, pizza availability or visiting Cummins Café? Get in
             touch with our friendly team. Phone orders welcome.
           </p>
@@ -44,64 +44,64 @@ export default function Contact() {
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             <a
               href={businessData.phone.href}
-              className="group rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#C58D49] hover:shadow-md"
+              className="group rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#C6A15B] hover:shadow-md"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#302018] text-[#C58D49]">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#183D32] text-[#C6A15B]">
                 <Phone className="h-5 w-5" />
               </span>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#302018]">Call Us</h2>
-              <p className="mt-1 font-body text-base font-semibold text-[#6F4E37] group-hover:text-[#C58D49]">
+              <h2 className="mt-4 font-display text-xl font-bold text-[#183D32]">Call Us</h2>
+              <p className="mt-1 font-body text-base font-semibold text-[#2D5949] group-hover:text-[#C6A15B]">
                 {businessData.phone.display}
               </p>
-              <p className="mt-1 font-body text-xs text-[#78695D]">Phone orders welcome</p>
+              <p className="mt-1 font-body text-xs text-[#657068]">Phone orders welcome</p>
             </a>
 
             <a
               href={businessData.email.href}
-              className="group rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#C58D49] hover:shadow-md"
+              className="group rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#C6A15B] hover:shadow-md"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#302018] text-[#C58D49]">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#183D32] text-[#C6A15B]">
                 <Mail className="h-5 w-5" />
               </span>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#302018]">Email Us</h2>
-              <p className="mt-1 break-all font-body text-sm font-semibold text-[#6F4E37] group-hover:text-[#C58D49]">
+              <h2 className="mt-4 font-display text-xl font-bold text-[#183D32]">Email Us</h2>
+              <p className="mt-1 break-all font-body text-sm font-semibold text-[#2D5949] group-hover:text-[#C6A15B]">
                 {businessData.email.display}
               </p>
-              <p className="mt-1 font-body text-xs text-[#78695D]">General enquiries &amp; feedback</p>
+              <p className="mt-1 font-body text-xs text-[#657068]">General enquiries &amp; feedback</p>
             </a>
 
             <a
               href={businessData.maps.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#C58D49] hover:shadow-md"
+              className="group rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#C6A15B] hover:shadow-md"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#302018] text-[#C58D49]">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#183D32] text-[#C6A15B]">
                 <MapPin className="h-5 w-5" />
               </span>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#302018]">Visit Our Café</h2>
-              <p className="mt-1 font-body text-sm text-[#302018]">{businessData.address.short}</p>
-              <p className="mt-1 font-body text-xs text-[#78695D]">South Australia, Australia</p>
+              <h2 className="mt-4 font-display text-xl font-bold text-[#183D32]">Visit Our Café</h2>
+              <p className="mt-1 font-body text-sm text-[#183D32]">{businessData.address.short}</p>
+              <p className="mt-1 font-body text-xs text-[#657068]">South Australia, Australia</p>
             </a>
 
-            <div className="rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-6 shadow-xs">
-              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#302018] text-[#C58D49]">
+            <div className="rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] p-6 shadow-xs">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#183D32] text-[#C6A15B]">
                 <Clock className="h-5 w-5" />
               </span>
-              <h2 className="mt-4 font-display text-xl font-bold text-[#302018]">Trading Hours</h2>
-              <p className="mt-1 font-body text-xs leading-relaxed text-[#302018]">
+              <h2 className="mt-4 font-display text-xl font-bold text-[#183D32]">Trading Hours</h2>
+              <p className="mt-1 font-body text-xs leading-relaxed text-[#183D32]">
                 {summaryHours.weekdays}
                 <br />
                 {summaryHours.weekends}
               </p>
-              <p className="mt-1 font-body text-xs text-[#C58D49]">{summaryHours.kitchen}</p>
+              <p className="mt-1 font-body text-xs text-[#C6A15B]">{summaryHours.kitchen}</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Contact Form & Trading Hours / Map */}
-      <section className="bg-[#FAF5EB] py-12 sm:py-16">
+      <section className="bg-[#F0EEE5] py-12 sm:py-16">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="min-w-0 lg:col-span-7">
             <ContactForm />
@@ -110,7 +110,7 @@ export default function Contact() {
           <div className="min-w-0 space-y-6 lg:col-span-5">
             <TradingHoursCard />
 
-            <div className="overflow-hidden rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] shadow-sm">
+            <div className="overflow-hidden rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] shadow-sm">
               <iframe
                 title="Cummins Café Location Map"
                 src={businessData.maps.embedUrl}
@@ -120,10 +120,10 @@ export default function Contact() {
               />
               <div className="flex flex-wrap items-center justify-between gap-3 p-5">
                 <div>
-                  <p className="font-display text-lg font-bold text-[#302018]">
+                  <p className="font-display text-lg font-bold text-[#183D32]">
                     {businessData.name}
                   </p>
-                  <p className="font-body text-xs text-[#78695D]">{businessData.address.full}</p>
+                  <p className="font-body text-xs text-[#657068]">{businessData.address.full}</p>
                 </div>
                 <MagneticButton
                   href={businessData.maps.directionsUrl}
@@ -132,7 +132,7 @@ export default function Contact() {
                   variant="dark"
                   className="!px-4 !py-2 !text-xs"
                 >
-                  <Navigation className="h-3.5 w-3.5 text-[#C58D49]" />
+                  <Navigation className="h-3.5 w-3.5 text-[#C6A15B]" />
                   <span>Get Directions</span>
                 </MagneticButton>
               </div>

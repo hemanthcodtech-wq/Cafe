@@ -25,53 +25,60 @@ export default function TradingHoursCard({
   } = useTradingHours();
 
   const cardBg = dark
-    ? 'bg-[#302018] text-[#FFF8EE] border-[#6F4E37]/45'
-    : 'bg-[#FFFFFF] text-[#302018] border-[#E8D8C4]';
-  const mutedText = dark ? 'text-[#E8D8C4]' : 'text-[#78695D]';
-  const rowBorder = dark ? 'border-[#FFF8EE]/10' : 'border-[#E8D8C4]/70';
+    ? 'bg-[#102B23] text-[#FAF7F0] border-[#C6A15B]/30'
+    : 'bg-[#FFFFFF] text-[#202923] border-[#DCE2D8]';
+  const mutedText = dark ? 'text-[#A8B5A2]' : 'text-[#657068]';
+  const rowBorder = dark ? 'border-[#FAF7F0]/10' : 'border-[#DCE2D8]/80';
 
   return (
-    <div className={`rounded-3xl border p-6 shadow-sm sm:p-8 ${cardBg} ${className}`}>
+    <div
+      {...(dark ? { 'data-dark-section': 'true' } : {})}
+      className={`rounded-3xl border p-6 shadow-xs sm:p-8 ${cardBg} ${className}`}
+    >
       {/* Live Status Badges calculated in Australia/Adelaide */}
       <div className="mb-6 flex flex-wrap items-center gap-2.5">
         <span
-          className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 font-nav text-xs font-semibold ${
-            isCafeOpen
-              ? 'bg-emerald-900/15 text-emerald-800 dark:text-emerald-300'
-              : 'bg-rose-900/15 text-rose-800 dark:text-rose-300'
-          } ${dark ? (isCafeOpen ? '!bg-emerald-500/20 !text-emerald-200' : '!bg-rose-500/20 !text-rose-200') : ''}`}
+          className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 font-nav text-xs font-semibold ${
+            dark
+              ? isCafeOpen
+                ? 'border-[#C6A15B]/40 bg-[#183D32] text-[#FAF7F0]'
+                : 'border-[#A8B5A2]/30 bg-[#183D32] text-[#A8B5A2]'
+              : isCafeOpen
+                ? 'border-[#183D32]/20 bg-[#183D32] text-[#FAF7F0]'
+                : 'border-[#DCE2D8] bg-[#F0EEE5] text-[#657068]'
+          }`}
         >
           <span
-            className={`h-2 w-2 rounded-full ${isCafeOpen ? 'bg-emerald-500' : 'bg-rose-500'}`}
+            className={`h-2 w-2 rounded-full ${
+              isCafeOpen ? 'bg-[#C6A15B]' : 'bg-[#A8B5A2]'
+            }`}
           />
           {cafeStatusLabel}
         </span>
 
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 font-nav text-xs font-semibold ${
+          className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-nav text-xs font-semibold ${
             dark
               ? isKitchenOpen
-                ? 'bg-[#C58D49]/20 text-[#FFF8EE]'
-                : 'bg-[#FFF8EE]/10 text-[#E8D8C4]'
+                ? 'border-[#C6A15B]/30 bg-[#183D32] text-[#FAF7F0]'
+                : 'border-[#FAF7F0]/15 bg-[#183D32]/60 text-[#A8B5A2]'
               : isKitchenOpen
-                ? 'bg-[#FAF5EB] text-[#6F4E37] border border-[#E8D8C4]'
-                : 'bg-amber-900/10 text-amber-900'
+                ? 'border-[#DCE2D8] bg-[#F0EEE5] text-[#183D32]'
+                : 'border-[#DCE2D8] bg-[#FAF7F0] text-[#657068]'
           }`}
         >
-          <Flame className="h-3.5 w-3.5 text-[#C58D49]" />
+          <Flame className="h-3.5 w-3.5 text-[#C6A15B]" />
           {kitchenStatusLabel}
         </span>
 
         {showPizza && (
           <span
             className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 font-nav text-xs font-semibold ${
-              dark
-                ? isPizzaAvailable
-                  ? 'bg-[#C58D49] text-[#FFFFFF]'
-                  : 'bg-[#FFF8EE]/10 text-[#E8D8C4]'
-                : isPizzaAvailable
-                  ? 'bg-[#C58D49] text-[#FFFFFF]'
-                  : 'bg-[#FAF5EB] text-[#78695D] border border-[#E8D8C4]'
+              isPizzaAvailable
+                ? 'bg-[#C6A15B] text-[#102B23]'
+                : dark
+                  ? 'border border-[#FAF7F0]/15 bg-[#183D32]/60 text-[#A8B5A2]'
+                  : 'border border-[#DCE2D8] bg-[#FAF7F0] text-[#657068]'
             }`}
           >
             <Pizza className="h-3.5 w-3.5" />
@@ -81,7 +88,7 @@ export default function TradingHoursCard({
       </div>
 
       {override?.note && (
-        <div className="mb-5 rounded-xl border border-[#C58D49]/40 bg-[#C58D49]/15 px-4 py-2.5 text-sm font-medium text-[#C58D49]">
+        <div className="mb-5 rounded-xl border border-[#C6A15B]/45 bg-[#C6A15B]/15 px-4 py-2.5 text-sm font-medium text-[#C6A15B]">
           {override.note}
         </div>
       )}
@@ -90,25 +97,33 @@ export default function TradingHoursCard({
         {showGeneral && (
           <div>
             <div className="mb-3 flex items-center gap-2">
-              <Clock className="h-4 w-4 text-[#C58D49]" />
-              <h3 className={`font-display text-xl font-semibold ${dark ? 'text-[#FFF8EE]' : 'text-[#302018]'}`}>
+              <Clock className="h-4 w-4 text-[#C6A15B]" />
+              <h3
+                className={`font-display text-xl font-semibold ${
+                  dark ? 'text-[#FAF7F0]' : 'text-[#183D32]'
+                }`}
+              >
                 General Café Hours
               </h3>
             </div>
-            <ul className="divide-y divide-transparent space-y-1.5 text-sm">
+            <ul className="space-y-1.5 text-sm">
               {generalTradingHours.map((item) => {
                 const isToday = item.dayIndex === adelaideNow.dayIndex;
                 return (
                   <li
                     key={item.day}
                     className={`flex items-center justify-between border-b py-1.5 ${rowBorder} ${
-                      isToday ? 'font-semibold text-[#C58D49]' : ''
+                      isToday
+                        ? dark
+                          ? 'font-semibold text-[#C6A15B]'
+                          : 'font-semibold text-[#183D32]'
+                        : ''
                     }`}
                   >
                     <span>
                       {item.day}
                       {isToday && (
-                        <span className="ml-2 rounded bg-[#C58D49]/15 px-1.5 py-0.5 text-[10px] uppercase tracking-wider text-[#C58D49]">
+                        <span className="ml-2 rounded bg-[#C6A15B]/20 px-1.5 py-0.5 text-[10px] uppercase tracking-wider text-[#C6A15B]">
                           Today
                         </span>
                       )}
@@ -125,8 +140,12 @@ export default function TradingHoursCard({
         {showPizza && (
           <div>
             <div className="mb-3 flex items-center gap-2">
-              <Pizza className="h-4 w-4 text-[#C58D49]" />
-              <h3 className={`font-display text-xl font-semibold ${dark ? 'text-[#FFF8EE]' : 'text-[#302018]'}`}>
+              <Pizza className="h-4 w-4 text-[#C6A15B]" />
+              <h3
+                className={`font-display text-xl font-semibold ${
+                  dark ? 'text-[#FAF7F0]' : 'text-[#183D32]'
+                }`}
+              >
                 Pizza Trading Hours
               </h3>
             </div>
@@ -137,7 +156,11 @@ export default function TradingHoursCard({
                   <li
                     key={item.day}
                     className={`flex items-center justify-between border-b py-1.5 ${rowBorder} ${
-                      isToday ? 'font-semibold text-[#C58D49]' : ''
+                      isToday
+                        ? dark
+                          ? 'font-semibold text-[#C6A15B]'
+                          : 'font-semibold text-[#183D32]'
+                        : ''
                     }`}
                   >
                     <span>{item.day}</span>

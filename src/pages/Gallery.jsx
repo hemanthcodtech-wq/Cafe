@@ -19,21 +19,21 @@ export default function Gallery() {
         ]}
       />
 
-      <section className="paper-texture border-b border-[#E8D8C4] bg-[#FFF8EE] py-12 sm:py-16">
+      <section className="paper-texture border-b border-[#DCE2D8] bg-[#FAF7F0] py-12 sm:py-16">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-4 sm:px-6 md:flex-row md:items-end lg:px-8">
           <div className="max-w-2xl">
-            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
               Cummins Café Gallery
             </p>
             <RevealText
               as="h1"
               immediate
-              className="mt-2 font-display font-bold leading-[1.1] text-[#302018]"
+              className="mt-2 font-display font-bold leading-[1.1] text-[#183D32]"
               style={{ fontSize: 'clamp(2.2rem, 4.2vw, 3.5rem)' }}
             >
               A Taste of Cummins Café
             </RevealText>
-            <p className="mt-3 font-body text-base text-[#78695D] sm:text-lg">
+            <p className="mt-3 font-body text-base text-[#657068] sm:text-lg">
               Browse dishes from our kitchen—filter by category or tap any photograph for
               full-screen view.
             </p>
@@ -46,7 +46,7 @@ export default function Gallery() {
         </div>
       </section>
 
-      <section className="bg-[#FFF8EE] py-12 sm:py-16">
+      <section className="bg-[#FAF7F0] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <GalleryMasonry />
         </div>

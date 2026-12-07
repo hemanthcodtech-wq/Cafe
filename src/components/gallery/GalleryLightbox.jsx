@@ -79,13 +79,13 @@ export default function GalleryLightbox({
           animate={{ opacity: 1 }}
           exit={prefersReduced ? { opacity: 0 } : { opacity: 0 }}
           transition={{ duration: 0.25 }}
-          className="fixed inset-0 z-[90] flex flex-col justify-between bg-[#302018]/96 p-4 text-[#FFF8EE] backdrop-blur-md sm:p-6"
+          className="fixed inset-0 z-[90] flex flex-col justify-between bg-[#102B23]/96 p-4 text-[#FAF7F0] backdrop-blur-md sm:p-6"
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
           {/* Top controls */}
           <div className="flex items-center justify-between gap-4">
-            <div className="text-xs font-nav font-semibold uppercase tracking-[0.18em] text-[#C58D49]">
+            <div className="font-nav text-xs font-semibold uppercase tracking-[0.18em] text-[#C6A15B]">
               {activeItem.category} • {activeIndex + 1} / {items.length}
             </div>
             <div className="flex items-center gap-2">
@@ -93,7 +93,7 @@ export default function GalleryLightbox({
                 type="button"
                 onClick={() => setZoomed((z) => !z)}
                 aria-label={zoomed ? 'Zoom out image' : 'Zoom in image'}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FFF8EE]/20 bg-[#FFF8EE]/10 text-[#FFF8EE] transition-colors hover:border-[#C58D49] hover:text-[#C58D49]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FAF7F0]/20 bg-[#183D32] text-[#FAF7F0] transition-colors hover:border-[#C6A15B] hover:text-[#C6A15B]"
               >
                 {zoomed ? <ZoomOut className="h-4 w-4" /> : <ZoomIn className="h-4 w-4" />}
               </button>
@@ -101,7 +101,7 @@ export default function GalleryLightbox({
                 type="button"
                 onClick={handleClose}
                 aria-label="Close lightbox"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FFF8EE]/20 bg-[#FFF8EE]/10 text-[#FFF8EE] transition-colors hover:border-[#C58D49] hover:text-[#C58D49]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#FAF7F0]/20 bg-[#183D32] text-[#FAF7F0] transition-colors hover:border-[#C6A15B] hover:text-[#C6A15B]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -114,7 +114,7 @@ export default function GalleryLightbox({
               type="button"
               onClick={handlePrevSlide}
               aria-label="Previous photograph"
-              className="absolute left-1 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-[#FFF8EE]/20 bg-[#302018]/75 text-[#FFF8EE] transition-colors hover:border-[#C58D49] hover:text-[#C58D49] sm:left-4"
+              className="absolute left-1 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF7F0]/20 bg-[#183D32]/85 text-[#FAF7F0] transition-colors hover:border-[#C6A15B] hover:text-[#C6A15B] sm:left-4"
             >
               <ChevronLeft className="h-6 w-6" />
             </button>
@@ -142,7 +142,7 @@ export default function GalleryLightbox({
               type="button"
               onClick={handleNextSlide}
               aria-label="Next photograph"
-              className="absolute right-1 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-[#FFF8EE]/20 bg-[#302018]/75 text-[#FFF8EE] transition-colors hover:border-[#C58D49] hover:text-[#C58D49] sm:right-4"
+              className="absolute right-1 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-[#FAF7F0]/20 bg-[#183D32]/85 text-[#FAF7F0] transition-colors hover:border-[#C6A15B] hover:text-[#C6A15B] sm:right-4"
             >
               <ChevronRight className="h-6 w-6" />
             </button>
@@ -150,11 +150,11 @@ export default function GalleryLightbox({
 
           {/* Caption */}
           <div className="mx-auto max-w-2xl text-center">
-            <h3 className="font-display text-xl font-semibold text-[#FFF8EE]">
+            <h3 className="font-display text-xl font-semibold text-[#FAF7F0]">
               {activeItem.title}
             </h3>
             {activeItem.caption && (
-              <p className="mt-1 font-body text-sm text-[#E8D8C4]">{activeItem.caption}</p>
+              <p className="mt-1 font-body text-sm text-[#A8B5A2]">{activeItem.caption}</p>
             )}
           </div>
         </motion.div>

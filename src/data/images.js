@@ -70,6 +70,30 @@ import creamyPenneAvif from '../assets/gallery/client/gal-12-creamy-penne-1200.a
 import creamyPenneWebp from '../assets/gallery/client/gal-12-creamy-penne-1200.webp';
 import creamyPenneSmall from '../assets/gallery/client/gal-12-creamy-penne-640.webp';
 
+import storeFront1Avif from '../assets/gallery/store-front-1-1200.avif';
+import storeFront1Webp from '../assets/gallery/store-front-1-1200.webp';
+import storeFront1Small from '../assets/gallery/store-front-1-640.webp';
+
+import storeFront2Avif from '../assets/gallery/store-front-2-1200.avif';
+import storeFront2Webp from '../assets/gallery/store-front-2-1200.webp';
+import storeFront2Small from '../assets/gallery/store-front-2-640.webp';
+
+import coffeePrep1Avif from '../assets/coffee/coffee-prep-1-1200.avif';
+import coffeePrep1Webp from '../assets/coffee/coffee-prep-1-1200.webp';
+import coffeePrep1Small from '../assets/coffee/coffee-prep-1-640.webp';
+
+import coffeePrep2Avif from '../assets/coffee/coffee-prep-2-1200.avif';
+import coffeePrep2Webp from '../assets/coffee/coffee-prep-2-1200.webp';
+import coffeePrep2Small from '../assets/coffee/coffee-prep-2-640.webp';
+
+import coffeePrep3Avif from '../assets/coffee/coffee-prep-3-1200.avif';
+import coffeePrep3Webp from '../assets/coffee/coffee-prep-3-1200.webp';
+import coffeePrep3Small from '../assets/coffee/coffee-prep-3-640.webp';
+
+import coffeePrep4Avif from '../assets/coffee/coffee-prep-4-1200.avif';
+import coffeePrep4Webp from '../assets/coffee/coffee-prep-4-1200.webp';
+import coffeePrep4Small from '../assets/coffee/coffee-prep-4-640.webp';
+
 export const cafeImages = {
   bigCountryBreakfast: {
     avif: bigCountryAvif,
@@ -195,6 +219,48 @@ export const cafeImages = {
     webp1200: creamyPenneWebp,
     webp640: creamyPenneSmall,
     alt: 'Freshly prepared penne pasta at Cummins Café',
+    isTemporary: false,
+  },
+  storeFront1: {
+    avif: storeFront1Avif,
+    webp1200: storeFront1Webp,
+    webp640: storeFront1Small,
+    alt: 'Cummins Café storefront and welcoming entrance on Bruce Terrace',
+    isTemporary: false,
+  },
+  storeFront2: {
+    avif: storeFront2Avif,
+    webp1200: storeFront2Webp,
+    webp640: storeFront2Small,
+    alt: 'Inside Cummins Café dining and counter area',
+    isTemporary: false,
+  },
+  coffeePrep1: {
+    avif: coffeePrep1Avif,
+    webp1200: coffeePrep1Webp,
+    webp640: coffeePrep1Small,
+    alt: 'Freshly preparing espresso coffee at Cummins Café',
+    isTemporary: false,
+  },
+  coffeePrep2: {
+    avif: coffeePrep2Avif,
+    webp1200: coffeePrep2Webp,
+    webp640: coffeePrep2Small,
+    alt: 'Barista pouring steamed milk into espresso at Cummins Café',
+    isTemporary: false,
+  },
+  coffeePrep3: {
+    avif: coffeePrep3Avif,
+    webp1200: coffeePrep3Webp,
+    webp640: coffeePrep3Small,
+    alt: 'Espresso extraction and coffee preparation at Cummins Café',
+    isTemporary: false,
+  },
+  coffeePrep4: {
+    avif: coffeePrep4Avif,
+    webp1200: coffeePrep4Webp,
+    webp640: coffeePrep4Small,
+    alt: 'Freshly made coffee ready to serve at Cummins Café',
     isTemporary: false,
   },
 };

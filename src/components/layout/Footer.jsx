@@ -1,13 +1,21 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUp, Mail, MapPin, Phone } from 'lucide-react';
 import { businessData } from '../../data/businessData';
 import { summaryHours } from '../../data/tradingHours';
+import { BotanicalSprig } from '../common/Illustrations';
+import { useReducedMotion } from '../../hooks/useReducedMotion';
+
+gsap.registerPlugin(ScrollTrigger);
 
 const CURRENT_YEAR = new Date().getFullYear();
 
 export default function Footer() {
   const [scrollProgress, setScrollProgress] = useState(0);
+  const footerRef = useRef(null);
+  const prefersReduced = useReducedMotion();
 
   useEffect(() => {
     const onScroll = () => {
@@ -19,6 +27,25 @@ export default function Footer() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    if (prefersReduced || !footerRef.current) return undefined;
+    const ctx = gsap.context(() => {
+      gsap.from('.footer-col', {
+        opacity: 0,
+        y: 18,
+        duration: 0.55,
+        stagger: 0.06,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: footerRef.current,
+          start: 'top 90%',
+          once: true,
+        },
+      });
+    }, footerRef);
+    return () => ctx.revert();
+  }, [prefersReduced]);
 
   const scrollToTop = () => {
     if (window.__cafeLenis) {
@@ -33,21 +60,29 @@ export default function Footer() {
   const strokeDashoffset = circumference * (1 - scrollProgress);
 
   return (
-    <footer className="relative bg-[#302018] pb-20 text-[#FFF8EE] md:pb-0">
-      {/* Decorative Caramel Top Border */}
-      <div className="h-1.5 w-full bg-gradient-to-r from-[#6F4E37] via-[#C58D49] to-[#6F4E37]" />
+    <footer
+      ref={footerRef}
+      data-dark-section="true"
+      className="relative overflow-hidden bg-[#102B23] pb-20 text-[#FAF7F0] md:pb-0"
+    >
+      {/* Thin Antique Gold Separator */}
+      <div className="h-[2px] w-full bg-gradient-to-r from-[#183D32] via-[#C6A15B] to-[#183D32]" />
 
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+      {/* Subtle Botanical Background Illustration */}
+      <BotanicalSprig className="pointer-events-none absolute -right-4 bottom-8 h-48 w-44 text-[#A8B5A2]/10" />
+      <BotanicalSprig className="pointer-events-none absolute -left-6 top-10 h-36 w-32 -scale-x-100 text-[#C6A15B]/10" />
+
+      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           {/* Column 1 — Branding */}
-          <div className="lg:col-span-1">
+          <div className="footer-col lg:col-span-1">
             <Link to="/" className="inline-block">
-              <p className="font-display text-2xl font-bold text-[#FFF8EE]">{businessData.name}</p>
-              <p className="mt-1 font-nav text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+              <p className="font-display text-2xl font-bold text-[#FAF7F0]">{businessData.name}</p>
+              <p className="mt-1 font-nav text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
                 {businessData.tagline}
               </p>
             </Link>
-            <p className="mt-4 font-body text-sm leading-relaxed text-[#E8D8C4]">
+            <p className="mt-4 font-body text-sm leading-relaxed text-[#A8B5A2]">
               Freshly prepared food, delicious coffee and friendly country hospitality in the heart
               of Cummins, South Australia.
             </p>
@@ -59,7 +94,7 @@ export default function Footer() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full border border-[#FFF8EE]/20 px-3 py-1 text-xs text-[#E8D8C4] transition-colors hover:border-[#C58D49] hover:text-[#C58D49]"
+                    className="rounded-full border border-[#C6A15B]/35 px-3 py-1 text-xs text-[#FAF7F0] transition-colors hover:border-[#C6A15B] hover:text-[#C6A15B]"
                   >
                     {social.label}
                   </a>
@@ -69,9 +104,9 @@ export default function Footer() {
           </div>
 
           {/* Column 2 — Quick Links */}
-          <div>
-            <h3 className="font-display text-lg font-semibold text-[#FFF8EE]">Quick Links</h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#E8D8C4]">
+          <div className="footer-col">
+            <h3 className="font-display text-lg font-semibold text-[#C6A15B]">Quick Links</h3>
+            <ul className="mt-4 space-y-2.5 text-sm text-[#FAF7F0]/85">
               {[
                 { label: 'Home', to: '/' },
                 { label: 'About Us', to: '/about' },
@@ -83,7 +118,7 @@ export default function Footer() {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="transition-colors hover:text-[#C58D49]"
+                    className="nav-underline inline-block transition-colors hover:text-[#C6A15B]"
                   >
                     {link.label}
                   </Link>
@@ -93,9 +128,9 @@ export default function Footer() {
           </div>
 
           {/* Column 3 — Explore Our Menu */}
-          <div>
-            <h3 className="font-display text-lg font-semibold text-[#FFF8EE]">Explore Our Menu</h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#E8D8C4]">
+          <div className="footer-col">
+            <h3 className="font-display text-lg font-semibold text-[#C6A15B]">Explore Our Menu</h3>
+            <ul className="mt-4 space-y-2.5 text-sm text-[#FAF7F0]/85">
               {[
                 { label: 'Breakfast', to: '/breakfast' },
                 { label: 'Café Menu', to: '/cafe-menu' },
@@ -106,7 +141,7 @@ export default function Footer() {
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="transition-colors hover:text-[#C58D49]"
+                    className="nav-underline inline-block transition-colors hover:text-[#C6A15B]"
                   >
                     {link.label}
                   </Link>
@@ -116,31 +151,31 @@ export default function Footer() {
           </div>
 
           {/* Column 4 — Contact */}
-          <div>
-            <h3 className="font-display text-lg font-semibold text-[#FFF8EE]">Contact</h3>
-            <ul className="mt-4 space-y-3 text-sm text-[#E8D8C4]">
+          <div className="footer-col">
+            <h3 className="font-display text-lg font-semibold text-[#C6A15B]">Contact</h3>
+            <ul className="mt-4 space-y-3 text-sm text-[#FAF7F0]/85">
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#C58D49]" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#C6A15B]" />
                 <a
                   href={businessData.maps.directionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="transition-colors hover:text-[#C58D49]"
+                  className="transition-colors hover:text-[#C6A15B]"
                 >
                   {businessData.address.short}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#C58D49]" />
-                <a href={businessData.phone.href} className="transition-colors hover:text-[#C58D49]">
+                <Phone className="h-4 w-4 shrink-0 text-[#C6A15B]" />
+                <a href={businessData.phone.href} className="transition-colors hover:text-[#C6A15B]">
                   {businessData.phone.display}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail className="h-4 w-4 shrink-0 text-[#C58D49]" />
+                <Mail className="h-4 w-4 shrink-0 text-[#C6A15B]" />
                 <a
                   href={businessData.email.href}
-                  className="break-all transition-colors hover:text-[#C58D49]"
+                  className="break-all transition-colors hover:text-[#C6A15B]"
                 >
                   {businessData.email.display}
                 </a>
@@ -149,38 +184,38 @@ export default function Footer() {
           </div>
 
           {/* Column 5 — Trading Hours */}
-          <div>
-            <h3 className="font-display text-lg font-semibold text-[#FFF8EE]">Trading Hours</h3>
-            <ul className="mt-4 space-y-2 text-sm text-[#E8D8C4]">
+          <div className="footer-col">
+            <h3 className="font-display text-lg font-semibold text-[#C6A15B]">Trading Hours</h3>
+            <ul className="mt-4 space-y-2 text-sm text-[#FAF7F0]/85">
               <li>{summaryHours.weekdays}</li>
               <li>{summaryHours.weekends}</li>
-              <li className="text-[#C58D49]">{summaryHours.kitchen}</li>
-              <li className="pt-1 text-xs leading-relaxed">
-                <strong className="font-semibold text-[#FFF8EE]">Pizza:</strong> Wednesday–Sunday,
+              <li className="text-[#C6A15B]">{summaryHours.kitchen}</li>
+              <li className="pt-1 text-xs leading-relaxed text-[#A8B5A2]">
+                <strong className="font-semibold text-[#FAF7F0]">Pizza:</strong> Wednesday–Sunday,
                 3:00 PM–7:00 PM
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-[#FFF8EE]/15 pt-8 text-xs text-[#E8D8C4] sm:flex-row">
+        {/* Thin Gold Bottom Bar */}
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-[#C6A15B]/25 pt-8 text-xs text-[#A8B5A2] sm:flex-row">
           <p>
             © {CURRENT_YEAR} {businessData.name}. All rights reserved.
           </p>
 
           <div className="flex flex-wrap items-center gap-6">
-            <Link to="/privacy-policy" className="transition-colors hover:text-[#C58D49]">
+            <Link to="/privacy-policy" className="transition-colors hover:text-[#C6A15B]">
               Privacy Policy
             </Link>
-            <Link to="/terms-and-conditions" className="transition-colors hover:text-[#C58D49]">
+            <Link to="/terms-and-conditions" className="transition-colors hover:text-[#C6A15B]">
               Terms &amp; Conditions
             </Link>
             <button
               type="button"
               onClick={scrollToTop}
               aria-label="Back to Top"
-              className="group inline-flex items-center gap-2 font-nav font-semibold text-[#FFF8EE] transition-colors hover:text-[#C58D49]"
+              className="group inline-flex items-center gap-2 font-nav font-semibold text-[#FAF7F0] transition-colors hover:text-[#C6A15B]"
             >
               <span>Back to Top</span>
               <span className="relative flex h-10 w-10 items-center justify-center">
@@ -190,7 +225,7 @@ export default function Footer() {
                     cy="20"
                     r={radius}
                     fill="none"
-                    stroke="rgba(255,248,238,0.15)"
+                    stroke="rgba(250,247,240,0.15)"
                     strokeWidth="2"
                   />
                   <circle
@@ -198,7 +233,7 @@ export default function Footer() {
                     cy="20"
                     r={radius}
                     fill="none"
-                    stroke="#C58D49"
+                    stroke="#C6A15B"
                     strokeWidth="2"
                     strokeDasharray={circumference}
                     strokeDashoffset={strokeDashoffset}

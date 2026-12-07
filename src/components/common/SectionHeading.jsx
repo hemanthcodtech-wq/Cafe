@@ -7,13 +7,14 @@ export default function SectionHeading({
   description,
   align = 'center',
   tone = 'dark',
+  editorial = false,
   showDivider = false,
   className = '',
 }) {
   const isCenter = align === 'center';
-  const titleColor = tone === 'light' ? 'text-[#FFF8EE]' : 'text-[#302018]';
-  const descColor = tone === 'light' ? 'text-[#E8D8C4]' : 'text-[#78695D]';
-  const eyebrowColor = tone === 'light' ? 'text-[#C58D49]' : 'text-[#6F4E37]';
+  const titleColor = tone === 'light' ? 'text-[#FAF7F0]' : 'text-[#183D32]';
+  const descColor = tone === 'light' ? 'text-[#A8B5A2]' : 'text-[#657068]';
+  const eyebrowColor = tone === 'light' ? 'text-[#C6A15B]' : 'text-[#2D5949]';
 
   return (
     <div className={`${isCenter ? 'mx-auto max-w-2xl text-center' : 'text-left'} ${className}`}>
@@ -26,8 +27,10 @@ export default function SectionHeading({
       )}
       <RevealText
         as="h2"
-        className={`font-display font-bold tracking-tight leading-[1.14] ${titleColor}`}
-        style={{ fontSize: 'clamp(1.85rem, 3.2vw, 2.85rem)' }}
+        className={`${
+          editorial ? 'font-editorial font-semibold' : 'font-display font-bold'
+        } tracking-tight leading-[1.12] ${titleColor}`}
+        style={{ fontSize: 'clamp(1.9rem, 3.3vw, 2.95rem)' }}
       >
         {title}
       </RevealText>

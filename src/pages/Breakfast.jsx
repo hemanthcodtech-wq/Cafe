@@ -44,21 +44,21 @@ export default function Breakfast() {
       />
 
       {/* Breakfast Hero */}
-      <section className="paper-texture border-b border-[#E8D8C4] bg-[#FFF8EE] py-14 sm:py-20">
+      <section className="paper-texture border-b border-[#DCE2D8] bg-[#FAF7F0] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="min-w-0 lg:col-span-6">
-            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
               All Day Breakfast
             </p>
             <RevealText
               as="h1"
               immediate
-              className="mt-3 font-display font-bold leading-[1.1] text-[#302018]"
+              className="mt-3 font-display font-bold leading-[1.1] text-[#183D32]"
               style={{ fontSize: 'clamp(2.2rem, 4.2vw, 3.5rem)' }}
             >
               Good Mornings Begin Here
             </RevealText>
-            <p className="mt-4 font-body text-base leading-relaxed text-[#78695D] sm:text-lg">
+            <p className="mt-4 font-body text-base leading-relaxed text-[#657068] sm:text-lg">
               Enjoy freshly prepared breakfast favourites, delicious country-style meals and quality
               coffee.
             </p>
@@ -75,7 +75,7 @@ export default function Breakfast() {
           </div>
 
           <div className="min-w-0 lg:col-span-6">
-            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
+            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#DCE2D8] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.eggsBenedict}
                 eager
@@ -89,10 +89,10 @@ export default function Breakfast() {
 
       {/* Featured Big Country Breakfast */}
       {featuredBigBreakfast && (
-        <section className="bg-[#FAF5EB] py-14 sm:py-18">
+        <section className="bg-[#F0EEE5] py-14 sm:py-18">
           <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             <div className="lg:col-span-6">
-              <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-lg aspect-[4/3]">
+              <RevealImage className="overflow-hidden rounded-[2rem] border border-[#DCE2D8] shadow-lg aspect-[4/3]">
                 <ResponsiveImage
                   image={cafeImages.bigCountryBreakfast}
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -100,22 +100,22 @@ export default function Breakfast() {
               </RevealImage>
             </div>
             <div className="lg:col-span-6">
-              <span className="rounded-full bg-[#C58D49]/15 px-3.5 py-1 font-nav text-xs font-semibold uppercase tracking-wider text-[#6F4E37]">
+              <span className="rounded-full bg-[#C6A15B]/15 px-3.5 py-1 font-nav text-xs font-semibold uppercase tracking-wider text-[#2D5949]">
                 Country Favourite
               </span>
-              <h2 className="mt-3 font-display text-3xl font-bold text-[#302018] sm:text-4xl">
+              <h2 className="mt-3 font-display text-3xl font-bold text-[#183D32] sm:text-4xl">
                 {featuredBigBreakfast.name}
               </h2>
-              <p className="mt-2 font-body text-2xl font-semibold text-[#C58D49]">
+              <p className="mt-2 font-body text-2xl font-semibold text-[#C6A15B]">
                 {formatPrice(featuredBigBreakfast.price)}
               </p>
-              <p className="mt-4 font-body text-base leading-relaxed text-[#78695D]">
+              <p className="mt-4 font-body text-base leading-relaxed text-[#657068]">
                 A generous plate crafted for hearty country appetites, served all day subject to
                 availability and kitchen hours (kitchen closes at 7:30 PM daily).
               </p>
               <div className="mt-6">
                 <MagneticButton href={businessData.phone.href} variant="dark">
-                  <Phone className="h-4 w-4 text-[#C58D49]" />
+                  <Phone className="h-4 w-4 text-[#C6A15B]" />
                   <span>Order by Phone • {businessData.phone.display}</span>
                 </MagneticButton>
               </div>
@@ -125,7 +125,7 @@ export default function Breakfast() {
       )}
 
       {/* Complete All Day Breakfast Menu + Extras */}
-      <section className="bg-[#FFF8EE] py-14 sm:py-20">
+      <section className="bg-[#FAF7F0] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Full Breakfast Selection"
@@ -141,8 +141,8 @@ export default function Breakfast() {
 
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
             {/* Breakfast Extras */}
-            <div className="rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] p-6 sm:p-8">
-              <h3 className="font-display text-2xl font-bold text-[#302018]">Breakfast Extras</h3>
+            <div className="rounded-3xl border border-[#DCE2D8] bg-[#F0EEE5] p-6 sm:p-8">
+              <h3 className="font-display text-2xl font-bold text-[#183D32]">Breakfast Extras</h3>
               <div className="mt-5 space-y-3">
                 {breakfastExtras.map((extra) => (
                   <MenuCard key={extra.id} item={extra} />
@@ -151,12 +151,12 @@ export default function Breakfast() {
             </div>
 
             {/* Pancakes & French Toast from Café Specials */}
-            <div className="rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] p-6 sm:p-8">
+            <div className="rounded-3xl border border-[#DCE2D8] bg-[#F0EEE5] p-6 sm:p-8">
               <div className="flex items-center justify-between gap-4">
-                <h3 className="font-display text-2xl font-bold text-[#302018]">
+                <h3 className="font-display text-2xl font-bold text-[#183D32]">
                   Sweet Morning Specials
                 </h3>
-                <span className="font-nav text-[11px] font-semibold uppercase tracking-wider text-[#C58D49]">
+                <span className="font-nav text-[11px] font-semibold uppercase tracking-wider text-[#C6A15B]">
                   From Café Specials
                 </span>
               </div>
@@ -165,7 +165,7 @@ export default function Breakfast() {
                   <MenuCard key={item.id} item={item} />
                 ))}
               </div>
-              <div className="mt-5 overflow-hidden rounded-2xl border border-[#E8D8C4] aspect-[16/9]">
+              <div className="mt-5 overflow-hidden rounded-2xl border border-[#DCE2D8] aspect-[16/9]">
                 <ResponsiveImage
                   image={cafeImages.pancakesBrunch}
                   sizes="(max-width: 1024px) 100vw, 45vw"
@@ -175,26 +175,26 @@ export default function Breakfast() {
           </div>
 
           {/* Coffee Recommendations */}
-          <div className="mt-12 rounded-3xl border border-[#E8D8C4] bg-[#302018] p-7 text-[#FFF8EE] sm:p-10">
+          <div className="mt-12 rounded-3xl border border-[#DCE2D8] bg-[#183D32] p-7 text-[#FAF7F0] sm:p-10">
             <div className="grid items-center gap-8 lg:grid-cols-12">
               <div className="lg:col-span-7">
-                <div className="flex items-center gap-2 text-[#C58D49]">
+                <div className="flex items-center gap-2 text-[#C6A15B]">
                   <Coffee className="h-5 w-5" />
                   <span className="font-nav text-xs font-semibold uppercase tracking-[0.2em]">
                     Morning Coffee Pairings
                   </span>
                 </div>
-                <h3 className="mt-2 font-display text-2xl font-bold text-[#FFF8EE] sm:text-3xl">
+                <h3 className="mt-2 font-display text-2xl font-bold text-[#FAF7F0] sm:text-3xl">
                   Pair Breakfast With Your Favourite Coffee
                 </h3>
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
                   {coffeePairings.map((drink) => (
                     <div
                       key={drink.id}
-                      className="flex items-center justify-between rounded-2xl border border-[#FFF8EE]/15 bg-[#FFF8EE]/5 px-4 py-3 text-sm"
+                      className="flex items-center justify-between rounded-2xl border border-[#FAF7F0]/15 bg-[#FAF7F0]/5 px-4 py-3 text-sm"
                     >
-                      <span className="font-medium text-[#FFF8EE]">{drink.name}</span>
-                      <span className="font-semibold text-[#C58D49]">
+                      <span className="font-medium text-[#FAF7F0]">{drink.name}</span>
+                      <span className="font-semibold text-[#C6A15B]">
                         {formatPrice(drink.regularPrice)} / {formatPrice(drink.largePrice)}
                       </span>
                     </div>

@@ -20,11 +20,12 @@ export default function FeaturedShowcase() {
   return (
     <>
       {/* Section 3 — Featured Food Showcase */}
-      <section className="bg-[#FFF8EE] py-16 sm:py-20 lg:py-24">
+      <section className="paper-texture bg-[#FAF7F0] py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Customer Favourites"
             title="Freshly Prepared. Full of Flavour."
+            editorial
             showDivider
           />
 
@@ -34,9 +35,13 @@ export default function FeaturedShowcase() {
                 key={dish.id}
                 to={dish.to}
                 data-cursor="MENU"
-                className="group flex flex-col overflow-hidden rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#C58D49] hover:shadow-xl"
+                className="group flex flex-col overflow-hidden rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] transition-all duration-300 hover:-translate-y-1 hover:border-[#C6A15B]"
               >
-                <RevealImage variant="scale" delay={idx * 0.04} className="aspect-[16/11] overflow-hidden">
+                <RevealImage
+                  variant="scale"
+                  delay={idx * 0.04}
+                  className="aspect-[16/11] overflow-hidden"
+                >
                   <ResponsiveImage
                     image={dish.image}
                     alt={dish.name}
@@ -47,22 +52,22 @@ export default function FeaturedShowcase() {
 
                 <div className="flex flex-1 flex-col justify-between p-6">
                   <div>
-                    <p className="font-nav text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C58D49]">
+                    <p className="font-nav text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C6A15B]">
                       {dish.category}
                     </p>
                     <div className="mt-2 flex items-baseline justify-between gap-3">
-                      <h3 className="font-display text-xl font-bold text-[#302018] transition-colors group-hover:text-[#6F4E37]">
+                      <h3 className="font-display text-xl font-bold text-[#183D32] transition-colors group-hover:text-[#2D5949]">
                         {dish.name}
                       </h3>
-                      <span className="shrink-0 font-body text-base font-semibold tabular-nums text-[#302018]">
+                      <span className="shrink-0 font-body text-base font-semibold tabular-nums text-[#183D32]">
                         {dish.priceLabel}
                       </span>
                     </div>
                   </div>
 
-                  <div className="mt-5 flex items-center justify-between border-t border-[#E8D8C4]/70 pt-4 font-nav text-xs font-semibold uppercase tracking-wider text-[#6F4E37]">
+                  <div className="mt-5 flex items-center justify-between border-t border-[#DCE2D8] pt-4 font-nav text-xs font-semibold uppercase tracking-wider text-[#183D32]">
                     <span>View Menu</span>
-                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-[#C58D49]" />
+                    <ArrowRight className="h-4 w-4 text-[#C6A15B] transition-transform duration-300 group-hover:translate-x-1" />
                   </div>
                 </div>
               </Link>
@@ -74,7 +79,8 @@ export default function FeaturedShowcase() {
       {/* Section 4 — Animated Marquee */}
       <div
         aria-label="Cummins Café Highlights"
-        className="marquee-wrapper overflow-hidden border-y border-[#302018]/15 bg-[#6F4E37] py-4 text-[#FFF8EE]"
+        data-dark-section="true"
+        className="marquee-wrapper overflow-hidden border-y border-[#C6A15B]/30 bg-[#183D32] py-4 text-[#FAF7F0]"
       >
         <div className="marquee-track">
           {[0, 1].map((dup) => (
@@ -82,10 +88,10 @@ export default function FeaturedShowcase() {
               {marqueePhrases.map((phrase, i) => (
                 <span
                   key={`${dup}-${i}`}
-                  className="inline-flex items-center font-display text-lg font-medium tracking-wide sm:text-xl"
+                  className="inline-flex items-center font-editorial text-xl font-semibold tracking-wide sm:text-2xl"
                 >
                   <span className="px-5">{phrase}</span>
-                  <span className="text-[#C58D49]" aria-hidden="true">
+                  <span className="text-[#C6A15B]" aria-hidden="true">
                     •
                   </span>
                 </span>

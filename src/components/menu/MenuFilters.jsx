@@ -1,3 +1,6 @@
+import { motion } from 'framer-motion';
+import { useReducedMotion } from '../../hooks/useReducedMotion';
+
 export default function MenuFilters({
   categories = [],
   activeCategory,
@@ -6,6 +9,8 @@ export default function MenuFilters({
   showAllOption = true,
   className = '',
 }) {
+  const prefersReduced = useReducedMotion();
+
   return (
     <div
       className={`no-scrollbar flex items-center gap-2 overflow-x-auto py-1 ${className}`}
@@ -18,13 +23,24 @@ export default function MenuFilters({
           role="tab"
           aria-selected={activeCategory === 'all'}
           onClick={() => onSelectCategory('all')}
-          className={`shrink-0 rounded-full px-4 py-2 font-nav text-xs font-semibold transition-all duration-200 ${
+          className={`relative shrink-0 rounded-full px-4 py-2 font-nav text-xs font-semibold transition-colors duration-200 ${
             activeCategory === 'all'
-              ? 'bg-[#302018] text-[#FFF8EE] shadow-sm'
-              : 'border border-[#E8D8C4] bg-[#FFFFFF] text-[#302018] hover:border-[#C58D49] hover:bg-[#FAF5EB]'
+              ? 'text-[#102B23]'
+              : 'border border-[#DCE2D8] bg-[#FFFFFF] text-[#183D32] hover:border-[#C6A15B]'
           }`}
         >
-          All Categories
+          {activeCategory === 'all' && (
+            <motion.span
+              layoutId="menu-filter-pill"
+              transition={
+                prefersReduced
+                  ? { duration: 0 }
+                  : { type: 'spring', stiffness: 420, damping: 32 }
+              }
+              className="absolute inset-0 rounded-full bg-[#C6A15B]"
+            />
+          )}
+          <span className="relative z-10">All Categories</span>
         </button>
       )}
 
@@ -40,13 +56,24 @@ export default function MenuFilters({
               onSelectCategory?.(cat.id);
               onAnchorClick?.(cat.id);
             }}
-            className={`shrink-0 rounded-full px-4 py-2 font-nav text-xs font-semibold transition-all duration-200 ${
+            className={`relative shrink-0 rounded-full px-4 py-2 font-nav text-xs font-semibold transition-colors duration-200 ${
               isActive
-                ? 'bg-[#C58D49] text-[#FFFFFF] shadow-sm'
-                : 'border border-[#E8D8C4] bg-[#FFFFFF] text-[#302018] hover:border-[#C58D49] hover:bg-[#FAF5EB]'
+                ? 'text-[#102B23]'
+                : 'border border-[#DCE2D8] bg-[#FFFFFF] text-[#183D32] hover:border-[#C6A15B]'
             }`}
           >
-            {cat.shortName || cat.name}
+            {isActive && (
+              <motion.span
+                layoutId="menu-filter-pill"
+                transition={
+                  prefersReduced
+                    ? { duration: 0 }
+                    : { type: 'spring', stiffness: 420, damping: 32 }
+                }
+                className="absolute inset-0 rounded-full bg-[#C6A15B]"
+              />
+            )}
+            <span className="relative z-10">{cat.shortName || cat.name}</span>
           </button>
         );
       })}

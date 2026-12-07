@@ -7,11 +7,11 @@ export default function MenuNotice({ dark = false, className = '' }) {
       <div
         className={`flex items-start gap-3 rounded-2xl border p-4 sm:p-5 ${
           dark
-            ? 'border-[#FFF8EE]/15 bg-[#3a271d] text-[#E8D8C4]'
-            : 'border-[#E8D8C4] bg-[#FAF5EB] text-[#78695D]'
+            ? 'border-[#C6A15B]/25 bg-[#183D32] text-[#A8B5A2]'
+            : 'border-[#DCE2D8] bg-[#F0EEE5] text-[#657068]'
         }`}
       >
-        <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#C58D49]" />
+        <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#C6A15B]" />
         <p className="font-body text-xs leading-relaxed sm:text-sm">
           {businessData.notices.pricingAndAvailability}
         </p>
@@ -20,11 +20,11 @@ export default function MenuNotice({ dark = false, className = '' }) {
       <div
         className={`flex items-start gap-3 rounded-2xl border p-4 sm:p-5 ${
           dark
-            ? 'border-[#C58D49]/35 bg-[#3a271d] text-[#FFF8EE]'
-            : 'border-[#C58D49]/40 bg-[#FFFFFF] text-[#302018]'
+            ? 'border-[#C6A15B]/45 bg-[#183D32] text-[#FAF7F0]'
+            : 'border-[#C6A15B]/50 bg-[#FFFFFF] text-[#202923]'
         }`}
       >
-        <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#C58D49]" />
+        <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#C6A15B]" />
         <p className="font-body text-xs leading-relaxed sm:text-sm">
           {businessData.notices.allergens}
         </p>

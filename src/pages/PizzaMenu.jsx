@@ -36,12 +36,12 @@ export default function PizzaMenu() {
       />
 
       {/* Dark Chocolate Pizza Hero */}
-      <section className="relative overflow-hidden border-b border-[#FFF8EE]/10 bg-[#302018] py-14 text-[#FFF8EE] sm:py-20">
+      <section className="relative overflow-hidden border-b border-[#FAF7F0]/10 bg-[#183D32] py-14 text-[#FAF7F0] sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#C58D49]/40 bg-[#C58D49]/15 px-4 py-1.5">
-              <Pizza className="h-3.5 w-3.5 text-[#C58D49]" />
-              <span className="font-nav text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#C6A15B]/40 bg-[#C6A15B]/15 px-4 py-1.5">
+              <Pizza className="h-3.5 w-3.5 text-[#C6A15B]" />
+              <span className="font-nav text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
                 Freshly Made Pizzas
               </span>
             </div>
@@ -49,18 +49,18 @@ export default function PizzaMenu() {
             <RevealText
               as="h1"
               immediate
-              className="mt-4 font-display font-bold leading-[1.08] text-[#FFF8EE]"
+              className="mt-4 font-display font-bold leading-[1.08] text-[#FAF7F0]"
               style={{ fontSize: 'clamp(2.3rem, 4.4vw, 3.75rem)' }}
             >
               Great Pizza. Great Company.
             </RevealText>
 
-            <p className="mt-4 font-body text-base leading-relaxed text-[#E8D8C4] sm:text-lg">
+            <p className="mt-4 font-body text-base leading-relaxed text-[#DCE2D8] sm:text-lg">
               Share delicious pizza with family and friends at Cummins Café.
             </p>
 
-            <div className="mt-6 space-y-2 text-sm text-[#E8D8C4]">
-              <p className="font-semibold text-[#FFF8EE]">Medium 12-inch | Large 15-inch</p>
+            <div className="mt-6 space-y-2 text-sm text-[#DCE2D8]">
+              <p className="font-semibold text-[#FAF7F0]">Medium 12-inch | Large 15-inch</p>
               <p>Available Wednesday to Sunday.</p>
               <p>Pizza trading hours: 3:00 PM–7:00 PM.</p>
               <p className="pt-1">
@@ -68,12 +68,12 @@ export default function PizzaMenu() {
                   className={`inline-flex items-center gap-2 rounded-full px-3 py-1 font-nav text-xs font-semibold ${
                     isPizzaAvailable
                       ? 'bg-emerald-500/20 text-emerald-200'
-                      : 'bg-[#FFF8EE]/10 text-[#E8D8C4]'
+                      : 'bg-[#FAF7F0]/10 text-[#DCE2D8]'
                   }`}
                 >
                   <span
                     className={`h-2 w-2 rounded-full ${
-                      isPizzaAvailable ? 'bg-emerald-400' : 'bg-[#C58D49]'
+                      isPizzaAvailable ? 'bg-emerald-400' : 'bg-[#C6A15B]'
                     }`}
                   />
                   {pizzaStatusLabel} (Adelaide time)
@@ -93,7 +93,7 @@ export default function PizzaMenu() {
           </div>
 
           <div className="lg:col-span-6">
-            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#C58D49]/35 shadow-2xl aspect-[4/3]">
+            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#C6A15B]/35 shadow-2xl aspect-[4/3]">
               <ResponsiveImage
                 image={pizzaHeroImage}
                 eager
@@ -106,7 +106,7 @@ export default function PizzaMenu() {
       </section>
 
       {/* Interactive Pizza Menu & Size Selector */}
-      <section className="bg-[#302018] py-14 text-[#FFF8EE] sm:py-20">
+      <section className="bg-[#183D32] py-14 text-[#FAF7F0] sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             tone="light"
@@ -123,10 +123,10 @@ export default function PizzaMenu() {
       </section>
 
       {/* Pizza Family Deal */}
-      <section id="pizza-family-deal" className="border-y border-[#C58D49]/30 bg-[#3a271d] py-14 text-[#FFF8EE] sm:py-20">
+      <section id="pizza-family-deal" className="border-y border-[#C6A15B]/30 bg-[#102B23] py-14 text-[#FAF7F0] sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#C58D49]/35 shadow-2xl aspect-[4/3]">
+            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#C6A15B]/35 shadow-2xl aspect-[4/3]">
               <ResponsiveImage
                 image={pizzaFamilyDeal.image}
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -134,27 +134,27 @@ export default function PizzaMenu() {
             </RevealImage>
           </div>
           <div className="lg:col-span-6">
-            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
               Pizza Family Deal
             </p>
             <h2
-              className="mt-2 font-display font-bold text-[#FFF8EE]"
+              className="mt-2 font-display font-bold text-[#FAF7F0]"
               style={{ fontSize: 'clamp(2.1rem, 4vw, 3.25rem)' }}
             >
               {pizzaFamilyDeal.heading}
             </h2>
             <ul className="mt-6 space-y-3">
               {pizzaFamilyDeal.includes.map((item) => (
-                <li key={item} className="flex items-center gap-3 font-body text-lg text-[#FFF8EE]">
-                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#C58D49]/25 text-[#C58D49]">
+                <li key={item} className="flex items-center gap-3 font-body text-lg text-[#FAF7F0]">
+                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#C6A15B]/25 text-[#C6A15B]">
                     <Check className="h-4 w-4" />
                   </span>
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
-            <p className="mt-5 inline-flex items-center gap-2 text-sm text-[#E8D8C4]">
-              <Clock className="h-4 w-4 text-[#C58D49]" />
+            <p className="mt-5 inline-flex items-center gap-2 text-sm text-[#DCE2D8]">
+              <Clock className="h-4 w-4 text-[#C6A15B]" />
               <span>Available {pizzaFamilyDeal.hoursLabel}.</span>
             </p>
             <div className="mt-7">
@@ -168,34 +168,34 @@ export default function PizzaMenu() {
       </section>
 
       {/* Pizza Hours, Size Info, Phone Ordering & Gallery */}
-      <section className="bg-[#FFF8EE] py-14 sm:py-20">
+      <section className="bg-[#FAF7F0] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl space-y-14 px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <TradingHoursCard />
             </div>
-            <div className="flex flex-col justify-between gap-6 rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] p-6 sm:p-8 lg:col-span-5">
+            <div className="flex flex-col justify-between gap-6 rounded-3xl border border-[#DCE2D8] bg-[#F0EEE5] p-6 sm:p-8 lg:col-span-5">
               <div>
-                <p className="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#C58D49]">
+                <p className="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#C6A15B]">
                   Pizza Sizes &amp; Ordering
                 </p>
-                <h3 className="mt-2 font-display text-2xl font-bold text-[#302018]">
+                <h3 className="mt-2 font-display text-2xl font-bold text-[#183D32]">
                   How to Order Pizza
                 </h3>
-                <ul className="mt-4 space-y-3 font-body text-sm leading-relaxed text-[#78695D]">
+                <ul className="mt-4 space-y-3 font-body text-sm leading-relaxed text-[#657068]">
                   <li>
-                    <strong className="text-[#302018]">Pizza Sizes:</strong> Choose from Medium
+                    <strong className="text-[#183D32]">Pizza Sizes:</strong> Choose from Medium
                     12-inch or Large 15-inch pizzas.
                   </li>
                   <li>
-                    <strong className="text-[#302018]">Pizza Availability:</strong> Wednesday to
+                    <strong className="text-[#183D32]">Pizza Availability:</strong> Wednesday to
                     Sunday from 3:00 PM to 7:00 PM. Unavailable Monday and Tuesday.
                   </li>
                   <li>
-                    <strong className="text-[#302018]">Phone Orders:</strong> Call us on{' '}
+                    <strong className="text-[#183D32]">Phone Orders:</strong> Call us on{' '}
                     <a
                       href={businessData.phone.href}
-                      className="font-semibold text-[#6F4E37] underline"
+                      className="font-semibold text-[#2D5949] underline"
                     >
                       {businessData.phone.display}
                     </a>{' '}
@@ -214,7 +214,7 @@ export default function PizzaMenu() {
                   rel="noopener noreferrer"
                   variant="dark"
                 >
-                  <MapPin className="h-4 w-4 text-[#C58D49]" />
+                  <MapPin className="h-4 w-4 text-[#C6A15B]" />
                   <span>Get Directions</span>
                 </MagneticButton>
               </div>
@@ -225,13 +225,13 @@ export default function PizzaMenu() {
           <div>
             <SectionHeading eyebrow="Pizza Gallery" title="Fresh From Our Pizza Oven" />
             <div className="mt-8 grid gap-6 md:grid-cols-2">
-              <RevealImage className="overflow-hidden rounded-3xl border border-[#E8D8C4] shadow-sm aspect-[16/10]">
+              <RevealImage className="overflow-hidden rounded-3xl border border-[#DCE2D8] shadow-sm aspect-[16/10]">
                 <ResponsiveImage
                   image={cafeImages.supremePizza}
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
               </RevealImage>
-              <RevealImage className="overflow-hidden rounded-3xl border border-[#E8D8C4] shadow-sm aspect-[16/10]">
+              <RevealImage className="overflow-hidden rounded-3xl border border-[#DCE2D8] shadow-sm aspect-[16/10]">
                 <ResponsiveImage
                   image={cafeImages.garlicBreadFeast}
                   sizes="(max-width: 768px) 100vw, 50vw"

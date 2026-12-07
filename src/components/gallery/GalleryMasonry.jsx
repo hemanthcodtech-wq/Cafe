@@ -50,8 +50,8 @@ export default function GalleryMasonry() {
               }}
               className={`relative rounded-full px-4 py-2 font-nav text-xs font-semibold transition-colors sm:text-sm ${
                 active
-                  ? 'text-[#FFFFFF]'
-                  : 'border border-[#E8D8C4] bg-[#FFFFFF] text-[#302018] hover:border-[#C58D49] hover:bg-[#FAF5EB]'
+                  ? 'text-[#FAF7F0]'
+                  : 'border border-[#DCE2D8] bg-[#FFFFFF] text-[#183D32] hover:border-[#C6A15B] hover:bg-[#F0EEE5]'
               }`}
             >
               {active && (
@@ -62,7 +62,7 @@ export default function GalleryMasonry() {
                       ? { duration: 0 }
                       : { type: 'spring', stiffness: 420, damping: 32 }
                   }
-                  className="absolute inset-0 rounded-full bg-[#302018]"
+                  className="absolute inset-0 rounded-full bg-[#183D32]"
                 />
               )}
               <span className="relative z-10">{cat}</span>
@@ -73,12 +73,12 @@ export default function GalleryMasonry() {
 
       {/* Empty-state note when a category (e.g. Café Interior or Our Team) has no photos yet */}
       {filteredItems.length === 0 ? (
-        <div className="mx-auto max-w-xl rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] px-6 py-12 text-center">
-          <Camera className="mx-auto h-10 w-10 text-[#C58D49]" />
-          <h3 className="mt-4 font-display text-2xl font-semibold text-[#302018]">
+        <div className="mx-auto max-w-xl rounded-3xl border border-[#DCE2D8] bg-[#F0EEE5] px-6 py-12 text-center">
+          <Camera className="mx-auto h-10 w-10 text-[#C6A15B]" />
+          <h3 className="mt-4 font-display text-2xl font-semibold text-[#183D32]">
             {selectedCategory} Photographs Coming Soon
           </h3>
-          <p className="mt-2 font-body text-sm leading-relaxed text-[#78695D]">
+          <p className="mt-2 font-body text-sm leading-relaxed text-[#657068]">
             Photographs for {selectedCategory} will appear here once supplied with permission by the
             Cummins Café team.
           </p>
@@ -104,7 +104,7 @@ export default function GalleryMasonry() {
                 onClick={() => setLightboxIndex(idx)}
                 data-cursor="VIEW"
                 aria-label={`View ${item.title} in full screen`}
-                className="group relative block w-full break-inside-avoid overflow-hidden rounded-3xl border border-[#E8D8C4] bg-[#FAF5EB] text-left shadow-sm transition-shadow duration-300 hover:shadow-xl"
+                className="group relative block w-full break-inside-avoid overflow-hidden rounded-3xl border border-[#DCE2D8] bg-[#F0EEE5] text-left transition-all duration-300 hover:border-[#C6A15B]"
               >
                 <div className={`w-full overflow-hidden ${aspectClass}`}>
                   <ResponsiveImage
@@ -114,11 +114,11 @@ export default function GalleryMasonry() {
                     imgClassName="transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                 </div>
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#302018]/90 via-[#302018]/45 to-transparent p-5 text-[#FFF8EE] opacity-100 transition-opacity duration-300 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100">
-                  <p className="font-nav text-[10px] font-semibold uppercase tracking-[0.2em] text-[#C58D49]">
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#102B23]/90 via-[#102B23]/45 to-transparent p-5 text-[#FAF7F0] opacity-100 transition-opacity duration-300 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100">
+                  <p className="font-nav text-[10px] font-semibold uppercase tracking-[0.2em] text-[#C6A15B]">
                     {item.category}
                   </p>
-                  <p className="mt-1 font-display text-lg font-semibold">{item.title}</p>
+                  <p className="mt-1 font-display text-lg font-semibold text-[#FAF7F0]">{item.title}</p>
                 </div>
               </motion.button>
             );

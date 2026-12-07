@@ -33,15 +33,18 @@ export default function MagneticButton({
 
   const variantClasses = {
     primary:
-      'bg-[#C58D49] text-[#FFFFFF] hover:bg-[#b27b3a] shadow-sm hover:shadow-md border border-[#C58D49]',
-    dark: 'bg-[#302018] text-[#FFF8EE] hover:bg-[#6F4E37] shadow-sm border border-[#302018]',
+      'bg-[#183D32] text-[#FFFFFF] hover:bg-[#102B23] border border-[#183D32]',
+    gold:
+      'bg-[#C6A15B] text-[#102B23] hover:bg-[#B38D47] border border-[#C6A15B]',
+    dark:
+      'bg-[#102B23] text-[#FAF7F0] hover:bg-[#2D5949] border border-[#102B23]',
     outline:
-      'bg-transparent text-[#302018] border border-[#6F4E37]/40 hover:border-[#C58D49] hover:bg-[#FAF5EB]',
+      'bg-transparent text-[#183D32] border border-[#183D32] hover:bg-[#183D32] hover:text-[#FFFFFF]',
     outlineLight:
-      'bg-transparent text-[#FFF8EE] border border-[#FFF8EE]/45 hover:border-[#C58D49] hover:bg-[#FFF8EE]/10',
+      'bg-transparent text-[#FAF7F0] border border-[#FAF7F0]/45 hover:border-[#C6A15B] hover:bg-[#C6A15B]/15',
   };
 
-  const baseClass = `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-nav text-sm font-semibold tracking-wide transition-all duration-300 ease-out active:scale-[0.98] ${
+  const baseClass = `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-nav text-sm font-semibold tracking-wide transition-all duration-300 ease-out hover:scale-[1.02] active:scale-[0.98] ${
     variantClasses[variant] || variantClasses.primary
   } ${className}`;
 

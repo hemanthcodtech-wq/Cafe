@@ -15,35 +15,35 @@ export default function TermsConditions() {
         ]}
       />
 
-      <section className="bg-[#FFF8EE] py-14 sm:py-20">
+      <section className="bg-[#FAF7F0] py-14 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+          <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
             Draft Terms (Subject to Client Approval)
           </p>
-          <h1 className="mt-2 font-display text-3xl font-bold text-[#302018] sm:text-4xl">
+          <h1 className="mt-2 font-display text-3xl font-bold text-[#183D32] sm:text-4xl">
             Terms &amp; Conditions
           </h1>
-          <p className="mt-3 font-body text-sm text-[#78695D]">
+          <p className="mt-3 font-body text-sm text-[#657068]">
             {businessData.name} • {businessData.address.full}
           </p>
 
-          <div className="mt-8 space-y-6 rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-6 font-body text-sm leading-relaxed text-[#78695D] sm:p-8 sm:text-base">
+          <div className="mt-8 space-y-6 rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] p-6 font-body text-sm leading-relaxed text-[#657068] sm:p-8 sm:text-base">
             <section>
-              <h2 className="font-display text-xl font-bold text-[#302018]">
+              <h2 className="font-display text-xl font-bold text-[#183D32]">
                 1. Menu Pricing &amp; Availability
               </h2>
               <p className="mt-2">{businessData.notices.pricingAndAvailability}</p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#302018]">
+              <h2 className="font-display text-xl font-bold text-[#183D32]">
                 2. Food Allergies &amp; Dietary Requirements
               </h2>
               <p className="mt-2">{businessData.notices.allergens}</p>
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#302018]">
+              <h2 className="font-display text-xl font-bold text-[#183D32]">
                 3. Trading &amp; Pizza Hours
               </h2>
               <p className="mt-2">
@@ -55,10 +55,10 @@ export default function TermsConditions() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#302018]">4. Phone Orders</h2>
+              <h2 className="font-display text-xl font-bold text-[#183D32]">4. Phone Orders</h2>
               <p className="mt-2">
                 Phone orders are welcome on{' '}
-                <a href={businessData.phone.href} className="font-semibold text-[#6F4E37] underline">
+                <a href={businessData.phone.href} className="font-semibold text-[#2D5949] underline">
                   {businessData.phone.display}
                 </a>{' '}
                 during trading hours, subject to kitchen and pizza availability.
@@ -66,7 +66,7 @@ export default function TermsConditions() {
             </section>
 
             <section>
-              <h2 className="font-display text-xl font-bold text-[#302018]">5. Website Content</h2>
+              <h2 className="font-display text-xl font-bold text-[#183D32]">5. Website Content</h2>
               <p className="mt-2">
                 Temporary licensed photography is used on this website during development until
                 original café photographs are supplied by {businessData.name}.

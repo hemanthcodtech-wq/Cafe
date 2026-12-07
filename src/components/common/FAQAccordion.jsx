@@ -20,10 +20,10 @@ export default function FAQAccordion({ items = [], dark = false }) {
             key={item.id}
             className={`overflow-hidden rounded-2xl border transition-colors duration-200 ${
               dark
-                ? 'border-[#FFF8EE]/15 bg-[#3a271d] text-[#FFF8EE]'
+                ? 'border-[#C6A15B]/25 bg-[#183D32] text-[#FAF7F0]'
                 : isOpen
-                  ? 'border-[#C58D49]/60 bg-[#FFFFFF] shadow-sm'
-                  : 'border-[#E8D8C4] bg-[#FAF5EB]'
+                  ? 'border-[#C6A15B] bg-[#FFFFFF] shadow-xs'
+                  : 'border-[#DCE2D8] bg-[#FFFFFF]'
             }`}
           >
             <button
@@ -35,13 +35,13 @@ export default function FAQAccordion({ items = [], dark = false }) {
             >
               <span
                 className={`font-display text-base font-semibold sm:text-lg ${
-                  dark ? 'text-[#FFF8EE]' : 'text-[#302018]'
+                  dark ? 'text-[#FAF7F0]' : 'text-[#183D32]'
                 }`}
               >
                 {item.question}
               </span>
               <ChevronDown
-                className={`h-5 w-5 shrink-0 text-[#C58D49] transition-transform duration-300 ${
+                className={`h-5 w-5 shrink-0 text-[#C6A15B] transition-transform duration-300 ${
                   isOpen ? 'rotate-180' : ''
                 }`}
               />
@@ -60,8 +60,8 @@ export default function FAQAccordion({ items = [], dark = false }) {
                   <div
                     className={`border-t px-5 pt-3 pb-5 font-body text-sm leading-relaxed sm:px-6 sm:text-base ${
                       dark
-                        ? 'border-[#FFF8EE]/10 text-[#E8D8C4]'
-                        : 'border-[#E8D8C4]/70 text-[#78695D]'
+                        ? 'border-[#FAF7F0]/10 text-[#A8B5A2]'
+                        : 'border-[#DCE2D8] text-[#657068]'
                     }`}
                   >
                     {item.answer}

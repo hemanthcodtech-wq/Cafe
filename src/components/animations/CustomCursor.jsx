@@ -8,6 +8,7 @@ export default function CustomCursor() {
   const dotRef = useRef(null);
   const ringRef = useRef(null);
   const [cursorLabel, setCursorLabel] = useState('');
+  const [onDarkSection, setOnDarkSection] = useState(false);
   const [visible, setVisible] = useState(false);
 
   const enabled = isFinePointer && !prefersReduced;
@@ -29,7 +30,7 @@ export default function CustomCursor() {
     const onMouseMove = (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
-      if (!visible) setVisible(true);
+      setVisible((v) => (v ? v : true));
 
       if (dotRef.current) {
         dotRef.current.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0)`;
@@ -38,6 +39,10 @@ export default function CustomCursor() {
       const cursorTarget = e.target?.closest?.('[data-cursor]');
       const nextLabel = cursorTarget?.getAttribute('data-cursor') || '';
       setCursorLabel((prev) => (prev === nextLabel ? prev : nextLabel));
+
+      const darkTarget = e.target?.closest?.('[data-dark-section="true"]');
+      const nextDark = Boolean(darkTarget);
+      setOnDarkSection((prev) => (prev === nextDark ? prev : nextDark));
     };
 
     const onMouseLeave = () => setVisible(false);
@@ -64,7 +69,7 @@ export default function CustomCursor() {
       document.removeEventListener('mouseenter', onMouseEnter);
       if (rafId) window.cancelAnimationFrame(rafId);
     };
-  }, [enabled, visible]);
+  }, [enabled]);
 
   if (!enabled || !visible) return null;
 
@@ -75,16 +80,22 @@ export default function CustomCursor() {
       <div
         ref={dotRef}
         aria-hidden="true"
-        className="pointer-events-none fixed top-0 left-0 z-[95] -mt-1.5 -ml-1.5 h-3 w-3 rounded-full bg-[#302018] transition-opacity duration-150"
+        className={`pointer-events-none fixed top-0 left-0 z-[95] -mt-1.5 -ml-1.5 h-3 w-3 rounded-full transition-colors duration-200 ${
+          onDarkSection ? 'bg-[#FAF7F0]' : 'bg-[#183D32]'
+        }`}
         style={{ opacity: hasLabel ? 0 : 1 }}
       />
       <div
         ref={ringRef}
         aria-hidden="true"
-        className={`pointer-events-none fixed top-0 left-0 z-[94] flex items-center justify-center rounded-full border transition-[width,height,margin,background-color,border-color] duration-200 ${
+        className={`pointer-events-none fixed top-0 left-0 z-[94] flex items-center justify-center rounded-full border transition-[width,height,margin,background-color,border-color,color] duration-200 ${
           hasLabel
-            ? '-mt-9 -ml-9 h-18 w-18 border-[#C58D49] bg-[#302018]/90 text-[#FFF8EE] shadow-lg'
-            : '-mt-4.5 -ml-4.5 h-9 w-9 border-[#C58D49]/80 bg-transparent'
+            ? onDarkSection
+              ? '-mt-9 -ml-9 h-18 w-18 border-[#C6A15B] bg-[#C6A15B] text-[#102B23] shadow-lg'
+              : '-mt-9 -ml-9 h-18 w-18 border-[#C6A15B] bg-[#183D32] text-[#FAF7F0] shadow-lg'
+            : onDarkSection
+              ? '-mt-4.5 -ml-4.5 h-9 w-9 border-[#C6A15B] bg-transparent'
+              : '-mt-4.5 -ml-4.5 h-9 w-9 border-[#C6A15B]/85 bg-transparent'
         }`}
       >
         {hasLabel && (

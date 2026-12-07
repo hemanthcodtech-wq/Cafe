@@ -19,10 +19,10 @@ const NotFound = lazy(() => import('../pages/NotFound'));
 
 function RouteLoader() {
   return (
-    <div className="flex min-h-[50vh] items-center justify-center bg-[#FFF8EE] px-4 py-20">
+    <div className="flex min-h-[50vh] items-center justify-center bg-[#FAF7F0] px-4 py-20">
       <div className="text-center">
-        <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-[#E8D8C4] border-t-[#C58D49]" />
-        <p className="mt-3 font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#6F4E37]">
+        <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-[#DCE2D8] border-t-[#C6A15B]" />
+        <p className="mt-3 font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#183D32]">
           Loading Cummins Café
         </p>
       </div>

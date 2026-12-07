@@ -37,24 +37,24 @@ export default function CoffeeDrinks() {
       />
 
       {/* Coffee Hero */}
-      <section className="paper-texture border-b border-[#E8D8C4] bg-[#FFF8EE] py-14 sm:py-20">
+      <section className="paper-texture border-b border-[#DCE2D8] bg-[#FAF7F0] py-14 sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <div className="mb-2 flex items-center gap-2">
               <CoffeeSteam className="h-8 w-8" tone="gold" />
-              <span className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+              <span className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
                 Coffee &amp; Drinks
               </span>
             </div>
             <RevealText
               as="h1"
               immediate
-              className="mt-2 font-display font-bold leading-[1.1] text-[#302018]"
+              className="mt-2 font-display font-bold leading-[1.1] text-[#183D32]"
               style={{ fontSize: 'clamp(2.2rem, 4.2vw, 3.5rem)' }}
             >
               Sip, Relax &amp; Enjoy
             </RevealText>
-            <p className="mt-4 font-body text-base leading-relaxed text-[#78695D] sm:text-lg">
+            <p className="mt-4 font-body text-base leading-relaxed text-[#657068] sm:text-lg">
               Take a moment to relax, catch up with friends or enjoy your favourite coffee alongside
               something delicious from our café.
             </p>
@@ -64,14 +64,14 @@ export default function CoffeeDrinks() {
                 <span>Visit Us</span>
               </MagneticButton>
               <MagneticButton href={businessData.phone.href} variant="dark">
-                <Phone className="h-4 w-4 text-[#C58D49]" />
+                <Phone className="h-4 w-4 text-[#C6A15B]" />
                 <span>Call to Order</span>
               </MagneticButton>
             </div>
           </div>
 
           <div className="lg:col-span-6">
-            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
+            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#DCE2D8] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.flatWhiteCoffee}
                 eager
@@ -84,13 +84,13 @@ export default function CoffeeDrinks() {
       </section>
 
       {/* Complete Coffee & Hot Drinks Table + Cold Drinks */}
-      <section className="bg-[#FAF5EB] py-14 sm:py-20">
+      <section className="bg-[#F0EEE5] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <div className="mb-6 flex items-center gap-2">
-                <Coffee className="h-5 w-5 text-[#C58D49]" />
-                <h2 className="font-display text-2xl font-bold text-[#302018] sm:text-3xl">
+                <Coffee className="h-5 w-5 text-[#C6A15B]" />
+                <h2 className="font-display text-2xl font-bold text-[#183D32] sm:text-3xl">
                   Coffee &amp; Hot Drinks Menu
                 </h2>
               </div>
@@ -99,10 +99,10 @@ export default function CoffeeDrinks() {
 
             <div className="space-y-6 lg:col-span-5">
               <div>
-                <h2 className="font-display text-2xl font-bold text-[#302018] sm:text-3xl">
+                <h2 className="font-display text-2xl font-bold text-[#183D32] sm:text-3xl">
                   Cold Drinks &amp; Combos
                 </h2>
-                <p className="mt-1 font-body text-sm text-[#78695D]">
+                <p className="mt-1 font-body text-sm text-[#657068]">
                   Chilled favourites and our Muffin &amp; Coffee Combo.
                 </p>
               </div>
@@ -111,7 +111,7 @@ export default function CoffeeDrinks() {
                   <MenuCard key={item.id} item={item} />
                 ))}
               </div>
-              <RevealImage className="overflow-hidden rounded-3xl border border-[#E8D8C4] shadow-sm aspect-[16/10]">
+              <RevealImage className="overflow-hidden rounded-3xl border border-[#DCE2D8] shadow-sm aspect-[16/10]">
                 <ResponsiveImage
                   image={cafeImages.icedCoffee}
                   sizes="(max-width: 1024px) 100vw, 40vw"
@@ -123,7 +123,7 @@ export default function CoffeeDrinks() {
       </section>
 
       {/* Coffee & Dessert Pairings */}
-      <section className="bg-[#FFF8EE] py-14 sm:py-20">
+      <section className="bg-[#FAF7F0] py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Sweet Pairings"
@@ -134,7 +134,7 @@ export default function CoffeeDrinks() {
 
           <div className="mt-10 grid items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <RevealImage className="overflow-hidden rounded-3xl border border-[#E8D8C4] shadow-md aspect-[4/3]">
+              <RevealImage className="overflow-hidden rounded-3xl border border-[#DCE2D8] shadow-md aspect-[4/3]">
                 <ResponsiveImage
                   image={cafeImages.dessertsPlatter}
                   sizes="(max-width: 1024px) 100vw, 42vw"

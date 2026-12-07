@@ -58,21 +58,21 @@ export default function CafeMenu() {
       />
 
       {/* Hero */}
-      <section className="paper-texture border-b border-[#E8D8C4] bg-[#FFF8EE] py-14 sm:py-18">
+      <section className="paper-texture border-b border-[#DCE2D8] bg-[#FAF7F0] py-14 sm:py-18">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="min-w-0 lg:col-span-6">
-            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C58D49]">
+            <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
               Cummins Café Kitchen
             </p>
             <RevealText
               as="h1"
               immediate
-              className="mt-3 font-display font-bold leading-[1.1] text-[#302018]"
+              className="mt-3 font-display font-bold leading-[1.1] text-[#183D32]"
               style={{ fontSize: 'clamp(2.2rem, 4.2vw, 3.5rem)' }}
             >
               Fresh Flavours. Satisfying Favourites.
             </RevealText>
-            <p className="mt-4 font-body text-base leading-relaxed text-[#78695D] sm:text-lg">
+            <p className="mt-4 font-body text-base leading-relaxed text-[#657068] sm:text-lg">
               From freshly toasted sandwiches and country burgers to chicken parmigiana, fish &amp;
               chips, yiros and sweet treats—cooked fresh for dine-in and takeaway.
             </p>
@@ -85,7 +85,7 @@ export default function CafeMenu() {
           </div>
 
           <div className="min-w-0 lg:col-span-6">
-            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#E8D8C4] shadow-xl aspect-[4/3]">
+            <RevealImage className="overflow-hidden rounded-[2rem] border border-[#DCE2D8] shadow-xl aspect-[4/3]">
               <ResponsiveImage
                 image={cafeImages.lotBeefBurger}
                 eager
@@ -98,7 +98,7 @@ export default function CafeMenu() {
       </section>
 
       {/* Promotional Spotlight Strip: Burgers, Schnitzels & Seafood */}
-      <section className="border-b border-[#E8D8C4] bg-[#FAF5EB] py-10">
+      <section className="border-b border-[#DCE2D8] bg-[#F0EEE5] py-10">
         <div className="mx-auto grid max-w-7xl gap-5 px-4 sm:px-6 md:grid-cols-3 lg:px-8">
           {[
             {
@@ -124,7 +124,7 @@ export default function CafeMenu() {
               key={promo.title}
               type="button"
               onClick={() => handleAnchorClick(promo.target)}
-              className="group flex items-center gap-4 rounded-3xl border border-[#E8D8C4] bg-[#FFFFFF] p-4 text-left shadow-xs transition-all hover:border-[#C58D49] hover:shadow-md"
+              className="group flex items-center gap-4 rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] p-4 text-left shadow-xs transition-all hover:border-[#C6A15B] hover:shadow-md"
             >
               <div className="h-20 w-20 shrink-0 overflow-hidden rounded-2xl">
                 <ResponsiveImage
@@ -134,8 +134,8 @@ export default function CafeMenu() {
                 />
               </div>
               <div>
-                <h2 className="font-display text-lg font-bold text-[#302018]">{promo.title}</h2>
-                <p className="mt-1 font-body text-xs leading-relaxed text-[#78695D]">
+                <h2 className="font-display text-lg font-bold text-[#183D32]">{promo.title}</h2>
+                <p className="mt-1 font-body text-xs leading-relaxed text-[#657068]">
                   {promo.desc}
                 </p>
               </div>
@@ -145,7 +145,7 @@ export default function CafeMenu() {
       </section>
 
       {/* Sticky Category Filter Bar */}
-      <div className="sticky top-[64px] z-30 border-b border-[#E8D8C4] bg-[#FAF5EB]/95 py-3.5 backdrop-blur-md">
+      <div className="sticky top-[64px] z-30 border-b border-[#DCE2D8] bg-[#F0EEE5]/95 py-3.5 backdrop-blur-md">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <MenuFilters
             categories={cafeCategories}
@@ -157,7 +157,7 @@ export default function CafeMenu() {
       </div>
 
       {/* Category Sections */}
-      <section className="bg-[#FFF8EE] py-6 sm:py-10">
+      <section className="bg-[#FAF7F0] py-6 sm:py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {visibleCategories.map((cat) => (
             <MenuCategory key={cat.id} category={cat} showCallCta />

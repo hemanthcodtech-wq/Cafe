@@ -13,10 +13,10 @@ export default function CoffeeSteam({ className = '', tone = 'gold' }) {
       paths.forEach((p, idx) => {
         gsap.fromTo(
           p,
-          { y: 6, opacity: 0.15 },
+          { y: 6, opacity: 0.2 },
           {
             y: -10,
-            opacity: 0.75,
+            opacity: 0.8,
             duration: 1.8 + idx * 0.3,
             repeat: -1,
             yoyo: true,
@@ -30,7 +30,8 @@ export default function CoffeeSteam({ className = '', tone = 'gold' }) {
     return () => ctx.revert();
   }, [prefersReduced]);
 
-  const strokeColor = tone === 'light' ? '#FFF8EE' : '#C58D49';
+  const strokeColor =
+    tone === 'light' ? '#FAF7F0' : tone === 'forest' ? '#183D32' : '#C6A15B';
 
   return (
     <svg

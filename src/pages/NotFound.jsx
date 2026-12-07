@@ -13,15 +13,15 @@ export default function NotFound() {
         path="/404"
       />
 
-      <section className="paper-texture flex min-h-[65vh] items-center justify-center bg-[#FFF8EE] px-4 py-20 text-center">
+      <section className="paper-texture flex min-h-[65vh] items-center justify-center bg-[#FAF7F0] px-4 py-20 text-center">
         <div className="mx-auto max-w-xl">
-          <p className="font-nav text-xs font-semibold uppercase tracking-[0.25em] text-[#C58D49]">
+          <p className="font-nav text-xs font-semibold uppercase tracking-[0.25em] text-[#C6A15B]">
             404 • Page Not Found
           </p>
-          <h1 className="mt-3 font-display text-4xl font-bold text-[#302018] sm:text-5xl">
+          <h1 className="mt-3 font-display text-4xl font-bold text-[#183D32] sm:text-5xl">
             Looks Like You Took a Country Detour
           </h1>
-          <p className="mt-4 font-body text-base leading-relaxed text-[#78695D]">
+          <p className="mt-4 font-body text-base leading-relaxed text-[#657068]">
             The page you&apos;re looking for isn&apos;t here—but fresh food, great coffee and
             friendly service are waiting back at Cummins Café.
           </p>
@@ -31,11 +31,11 @@ export default function NotFound() {
               <span>Back to Home</span>
             </MagneticButton>
             <MagneticButton to="/menu" variant="dark">
-              <UtensilsCrossed className="h-4 w-4 text-[#C58D49]" />
+              <UtensilsCrossed className="h-4 w-4 text-[#C6A15B]" />
               <span>Explore Our Menu</span>
             </MagneticButton>
             <MagneticButton href={businessData.phone.href} variant="outline">
-              <Phone className="h-4 w-4 text-[#C58D49]" />
+              <Phone className="h-4 w-4 text-[#C6A15B]" />
               <span>{businessData.phone.display}</span>
             </MagneticButton>
           </div>
