@@ -90,17 +90,25 @@ import gal27Avif from '../assets/gallery/client/gal-27-strawberry-cheesecake-120
 import gal27Webp from '../assets/gallery/client/gal-27-strawberry-cheesecake-1200.webp';
 import gal27Small from '../assets/gallery/client/gal-27-strawberry-cheesecake-640.webp';
 
-import gal28Avif from '../assets/gallery/client/gal-28-cafe-interior-1200.avif';
-import gal28Webp from '../assets/gallery/client/gal-28-cafe-interior-1200.webp';
-import gal28Small from '../assets/gallery/client/gal-28-cafe-interior-640.webp';
+import gal28Avif from '../assets/int/i1-1200.avif';
+import gal28Webp from '../assets/int/i1-1200.webp';
+import gal28Small from '../assets/int/i1-640.webp';
 
-import gal29Avif from '../assets/gallery/client/gal-29-our-team-1200.avif';
-import gal29Webp from '../assets/gallery/client/gal-29-our-team-1200.webp';
-import gal29Small from '../assets/gallery/client/gal-29-our-team-640.webp';
+import int2Avif from '../assets/int/i2-1200.avif';
+import int2Webp from '../assets/int/i2-1200.webp';
+import int2Small from '../assets/int/i2-640.webp';
 
-import gal30Avif from '../assets/gallery/client/gal-30-our-barista-1200.avif';
-import gal30Webp from '../assets/gallery/client/gal-30-our-barista-1200.webp';
-import gal30Small from '../assets/gallery/client/gal-30-our-barista-640.webp';
+import int3Avif from '../assets/int/i3-1200.avif';
+import int3Webp from '../assets/int/i3-1200.webp';
+import int3Small from '../assets/int/i3-640.webp';
+
+import gal29Avif from '../assets/int/i4-1200.avif';
+import gal29Webp from '../assets/int/i4-1200.webp';
+import gal29Small from '../assets/int/i4-640.webp';
+
+import gal30Avif from '../assets/int/i5-1200.avif';
+import gal30Webp from '../assets/int/i5-1200.webp';
+import gal30Small from '../assets/int/i5-640.webp';
 
 import { cafeImages } from './images';
 
@@ -426,7 +434,33 @@ export const galleryItems = [
       avif: gal28Avif,
       webp1200: gal28Webp,
       webp640: gal28Small,
-      alt: 'Sunlit Australian country café interior with oak tables and indoor plants',
+      alt: 'Cummins Café interior dining area',
+    },
+  },
+  {
+    id: 'gal-cafe-interior-2',
+    title: 'Café Seating & Counter',
+    category: 'Café Interior',
+    aspect: 'wide',
+    caption: 'Comfortable country dining space for locals, families and travellers.',
+    image: {
+      avif: int2Avif,
+      webp1200: int2Webp,
+      webp640: int2Small,
+      alt: 'Cummins Café interior seating and counter',
+    },
+  },
+  {
+    id: 'gal-cafe-interior-3',
+    title: 'Warm Country Atmosphere',
+    category: 'Café Interior',
+    aspect: 'wide',
+    caption: 'Relax and enjoy fresh food and great coffee in Cummins.',
+    image: {
+      avif: int3Avif,
+      webp1200: int3Webp,
+      webp640: int3Small,
+      alt: 'Cummins Café interior view',
     },
   },
   {
