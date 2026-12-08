@@ -90,6 +90,20 @@ import gal27Avif from '../assets/gallery/client/gal-27-strawberry-cheesecake-120
 import gal27Webp from '../assets/gallery/client/gal-27-strawberry-cheesecake-1200.webp';
 import gal27Small from '../assets/gallery/client/gal-27-strawberry-cheesecake-640.webp';
 
+import gal28Avif from '../assets/gallery/client/gal-28-cafe-interior-1200.avif';
+import gal28Webp from '../assets/gallery/client/gal-28-cafe-interior-1200.webp';
+import gal28Small from '../assets/gallery/client/gal-28-cafe-interior-640.webp';
+
+import gal29Avif from '../assets/gallery/client/gal-29-our-team-1200.avif';
+import gal29Webp from '../assets/gallery/client/gal-29-our-team-1200.webp';
+import gal29Small from '../assets/gallery/client/gal-29-our-team-640.webp';
+
+import gal30Avif from '../assets/gallery/client/gal-30-our-barista-1200.avif';
+import gal30Webp from '../assets/gallery/client/gal-30-our-barista-1200.webp';
+import gal30Small from '../assets/gallery/client/gal-30-our-barista-640.webp';
+
+import { cafeImages } from './images';
+
 export const galleryCategories = [
   'All',
   'Breakfast',
@@ -400,6 +414,61 @@ export const galleryItems = [
       webp1200: gal23Webp,
       webp640: gal23Small,
       alt: 'Hot chicken and vegetable soup prepared in the café kitchen',
+    },
+  },
+  {
+    id: 'gal-cafe-interior-1',
+    title: 'Sunlit Country Café Dining',
+    category: 'Café Interior',
+    aspect: 'wide',
+    caption: 'Warm oak tables, soft linen seating and a welcoming country atmosphere.',
+    image: {
+      avif: gal28Avif,
+      webp1200: gal28Webp,
+      webp640: gal28Small,
+      alt: 'Sunlit Australian country café interior with oak tables and indoor plants',
+    },
+  },
+  {
+    id: 'gal-cafe-interior-store-1',
+    title: 'Cummins Café Storefront',
+    category: 'Café Interior',
+    aspect: 'square',
+    caption: 'Welcome to Cummins Café on Bruce Terrace, Cummins SA.',
+    image: cafeImages.storeFront1,
+  },
+  {
+    id: 'gal-cafe-interior-store-2',
+    title: 'Inside Cummins Café',
+    category: 'Café Interior',
+    aspect: 'tall',
+    caption: 'Comfortable dine-in seating and counter service for locals and visitors.',
+    image: cafeImages.storeFront2,
+  },
+  {
+    id: 'gal-our-team-1',
+    title: 'Friendly Country Hospitality',
+    category: 'Our Team',
+    aspect: 'wide',
+    caption: 'Our welcoming team ready to serve fresh food and great coffee.',
+    image: {
+      avif: gal29Avif,
+      webp1200: gal29Webp,
+      webp640: gal29Small,
+      alt: 'Friendly country café team standing together behind the timber espresso counter',
+    },
+  },
+  {
+    id: 'gal-our-team-2',
+    title: 'Crafted With Care',
+    category: 'Our Team',
+    aspect: 'wide',
+    caption: 'Freshly poured espresso and warm service every day.',
+    image: {
+      avif: gal30Avif,
+      webp1200: gal30Webp,
+      webp640: gal30Small,
+      alt: 'Smiling barista pouring steamed milk into a ceramic coffee cup behind the café counter',
     },
   },
 ];
