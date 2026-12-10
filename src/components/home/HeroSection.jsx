@@ -91,7 +91,7 @@ export default function HeroSection() {
               <div className="hero-stagger inline-flex items-center gap-2 rounded-full border border-[#C6A15B]/40 bg-[#102B23] px-4 py-1.5">
                 <span className="h-2 w-2 rounded-full bg-[#C6A15B]" />
                 <span className="font-nav text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
-                  Welcome to Cummins Café
+                  Welcome to Cummins Corner Café
                 </span>
               </div>
 

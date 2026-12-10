@@ -25,8 +25,8 @@ export default function PizzaMenu() {
   return (
     <PageTransition>
       <SEO
-        title="Pizza Menu | Freshly Made Pizzas & $59 Family Deal — Cummins Café"
-        description="Freshly made pizzas at Cummins Café, Wednesday to Sunday 3:00 PM–7:00 PM. Medium 12-inch and Large 15-inch pizzas plus our $59 Pizza Family Deal."
+        title="Pizza Menu | Freshly Made Pizzas & $59 Family Deal — Cummins Corner Café"
+        description="Freshly made pizzas at Cummins Corner Café, Wednesday to Sunday 3:00 PM–7:00 PM. Medium 12-inch and Large 15-inch pizzas plus our $59 Pizza Family Deal."
         path="/pizza-menu"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -56,7 +56,7 @@ export default function PizzaMenu() {
             </RevealText>
 
             <p className="mt-4 font-body text-base leading-relaxed text-[#DCE2D8] sm:text-lg">
-              Share delicious pizza with family and friends at Cummins Café.
+              Share delicious pizza with family and friends at Cummins Corner Café.
             </p>
 
             <div className="mt-6 space-y-2 text-sm text-[#DCE2D8]">

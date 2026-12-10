@@ -14,7 +14,7 @@ export default function AboutCummins() {
     <PageTransition>
       <SEO
         title="About Cummins | Eyre Peninsula Café in Cummins SA"
-        description="Discover Cummins on the Eyre Peninsula, South Australia, and how Cummins Café serves the local farming community, families and travellers."
+        description="Discover Cummins on the Eyre Peninsula, South Australia, and how Cummins Corner Café serves the local farming community, families and travellers."
         path="/about-cummins"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -96,7 +96,7 @@ export default function AboutCummins() {
                 Friendly Service Every Day
               </h2>
               <p className="mt-3 font-body text-sm leading-relaxed text-[#657068] sm:text-base">
-                Cummins Café is proud to provide a welcoming place for locals and visitors to enjoy
+                Cummins Corner Café is proud to provide a welcoming place for locals and visitors to enjoy
                 good food, great coffee and friendly service in a relaxed town setting.
               </p>
             </article>
@@ -118,7 +118,7 @@ export default function AboutCummins() {
         </div>
       </section>
 
-      {/* Visit Cummins Café CTA */}
+      {/* Visit Cummins Corner Café CTA */}
       <section className="bg-[#FAF7F0] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
@@ -132,7 +132,7 @@ export default function AboutCummins() {
           <div className="lg:col-span-6">
             <SectionHeading
               align="left"
-              eyebrow="Visit Cummins Café"
+              eyebrow="Visit Cummins Corner Café"
               title="Stop By 62 Bruce Terrace"
             />
             <p className="mt-4 font-body text-base leading-relaxed text-[#657068] sm:text-[17px]">
@@ -140,7 +140,7 @@ export default function AboutCummins() {
               <a href={businessData.phone.href} className="font-semibold text-[#2D5949] underline">
                 {businessData.phone.display}
               </a>
-              . We look forward to welcoming you to Cummins Café.
+              . We look forward to welcoming you to Cummins Corner Café.
             </p>
             <div className="mt-7 flex flex-wrap gap-3.5">
               <MagneticButton href={businessData.phone.href} variant="primary">

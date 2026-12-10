@@ -135,7 +135,7 @@ export const galleryItems = [
       avif: gal06Avif,
       webp1200: gal06Webp,
       webp640: gal06Small,
-      alt: 'Poached egg and smashed avocado on toast garnished with herbs at Cummins Café',
+      alt: 'Poached egg and smashed avocado on toast garnished with herbs at Cummins Corner Café',
     },
   },
   {
@@ -148,7 +148,7 @@ export const galleryItems = [
       avif: gal02Avif,
       webp1200: gal02Webp,
       webp640: gal02Small,
-      alt: 'Freshly baked Supreme pizza from Cummins Café',
+      alt: 'Freshly baked Supreme pizza from Cummins Corner Café',
     },
   },
   {
@@ -161,7 +161,7 @@ export const galleryItems = [
       avif: gal15Avif,
       webp1200: gal15Webp,
       webp640: gal15Small,
-      alt: 'Loaded sesame bun burger with golden onion rings at Cummins Café',
+      alt: 'Loaded sesame bun burger with golden onion rings at Cummins Corner Café',
     },
   },
   {
@@ -174,7 +174,7 @@ export const galleryItems = [
       avif: gal04Avif,
       webp1200: gal04Webp,
       webp640: gal04Small,
-      alt: 'Chicken Parmigiana with golden chips at Cummins Café',
+      alt: 'Chicken Parmigiana with golden chips at Cummins Corner Café',
     },
   },
   {
@@ -182,12 +182,12 @@ export const galleryItems = [
     title: 'Frothy Cappuccino & Hot Drinks',
     category: 'Coffee & Drinks',
     aspect: 'square',
-    caption: 'Warm, chocolate-dusted coffee served fresh at Cummins Café.',
+    caption: 'Warm, chocolate-dusted coffee served fresh at Cummins Corner Café.',
     image: {
       avif: gal10Avif,
       webp1200: gal10Webp,
       webp640: gal10Small,
-      alt: 'Warm frothy cappuccino dusted with chocolate at Cummins Café',
+      alt: 'Warm frothy cappuccino dusted with chocolate at Cummins Corner Café',
     },
   },
   {
@@ -200,7 +200,7 @@ export const galleryItems = [
       avif: gal22Avif,
       webp1200: gal22Webp,
       webp640: gal22Small,
-      alt: 'Traditional South Australian pie floater at Cummins Café',
+      alt: 'Traditional South Australian pie floater at Cummins Corner Café',
     },
   },
   {
@@ -226,7 +226,7 @@ export const galleryItems = [
       avif: gal11Avif,
       webp1200: gal11Webp,
       webp640: gal11Small,
-      alt: 'Plated avocado and poached egg breakfast dishes at Cummins Café',
+      alt: 'Plated avocado and poached egg breakfast dishes at Cummins Corner Café',
     },
   },
   {
@@ -252,7 +252,7 @@ export const galleryItems = [
       avif: gal18Avif,
       webp1200: gal18Webp,
       webp640: gal18Small,
-      alt: 'Calamari rings with hot chips and salad at Cummins Café',
+      alt: 'Calamari rings with hot chips and salad at Cummins Corner Café',
     },
   },
   {
@@ -330,7 +330,7 @@ export const galleryItems = [
       avif: gal12Avif,
       webp1200: gal12Webp,
       webp640: gal12Small,
-      alt: 'Creamy penne pasta dish at Cummins Café',
+      alt: 'Creamy penne pasta dish at Cummins Corner Café',
     },
   },
   {
@@ -382,7 +382,7 @@ export const galleryItems = [
       avif: gal09Avif,
       webp1200: gal09Webp,
       webp640: gal09Small,
-      alt: 'Freshly prepared savoury catering platter at Cummins Café',
+      alt: 'Freshly prepared savoury catering platter at Cummins Corner Café',
     },
   },
   {
@@ -434,7 +434,7 @@ export const galleryItems = [
       avif: gal28Avif,
       webp1200: gal28Webp,
       webp640: gal28Small,
-      alt: 'Cummins Café interior dining area',
+      alt: 'Cummins Corner Café interior dining area',
     },
   },
   {
@@ -447,7 +447,7 @@ export const galleryItems = [
       avif: int2Avif,
       webp1200: int2Webp,
       webp640: int2Small,
-      alt: 'Cummins Café interior seating and counter',
+      alt: 'Cummins Corner Café interior seating and counter',
     },
   },
   {
@@ -460,20 +460,20 @@ export const galleryItems = [
       avif: int3Avif,
       webp1200: int3Webp,
       webp640: int3Small,
-      alt: 'Cummins Café interior view',
+      alt: 'Cummins Corner Café interior view',
     },
   },
   {
     id: 'gal-cafe-interior-store-1',
-    title: 'Cummins Café Storefront',
+    title: 'Cummins Corner Café Storefront',
     category: 'Café Interior',
     aspect: 'square',
-    caption: 'Welcome to Cummins Café on Bruce Terrace, Cummins SA.',
+    caption: 'Welcome to Cummins Corner Café on Bruce Terrace, Cummins SA.',
     image: cafeImages.storeFront1,
   },
   {
     id: 'gal-cafe-interior-store-2',
-    title: 'Inside Cummins Café',
+    title: 'Inside Cummins Corner Café',
     category: 'Café Interior',
     aspect: 'tall',
     caption: 'Comfortable dine-in seating and counter service for locals and visitors.',

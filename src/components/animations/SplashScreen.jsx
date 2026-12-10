@@ -145,7 +145,7 @@ export default function SplashScreen({ onComplete }) {
     <div
       ref={containerRef}
       role="status"
-      aria-label="Loading Cummins Café"
+      aria-label="Loading Cummins Corner Café"
       className="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden"
     >
       {/* Split Dark Forest Green Curtain Panels */}

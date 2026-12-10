@@ -35,20 +35,6 @@ export default function StoryAndCategories() {
   useEffect(() => {
     if (prefersReduced || !isDesktop) return undefined;
     const ctx = gsap.context(() => {
-      if (catGridRef.current) {
-        gsap.from('.cat-stagger-card', {
-          opacity: 0,
-          y: 22,
-          stagger: 0.045,
-          duration: 0.55,
-          ease: 'power2.out',
-          scrollTrigger: {
-            trigger: catGridRef.current,
-            start: 'top 86%',
-            once: true,
-          },
-        });
-      }
       if (goldLineRef.current) {
         gsap.fromTo(
           goldLineRef.current,
@@ -78,7 +64,7 @@ export default function StoryAndCategories() {
 
   return (
     <>
-      {/* Section 5 — About Us / Welcome to Cummins Café */}
+      {/* Section 5 — About Us / Welcome to Cummins Corner Café */}
       <section className="relative overflow-hidden bg-[#F0EEE5] py-16 sm:py-20 lg:py-24">
         <BotanicalSprig className="pointer-events-none absolute top-6 right-8 hidden text-[#A8B5A2]/45 lg:block" />
 
@@ -118,7 +104,7 @@ export default function StoryAndCategories() {
 
             <div className="mt-6 space-y-4 font-body text-base leading-relaxed text-[#657068] sm:text-[17px]">
               <p>
-                Located in the heart of Cummins, South Australia, Cummins Café is proud to be part
+                Located in the heart of Cummins, South Australia, Cummins Corner Café is proud to be part
                 of a welcoming regional farming community.
               </p>
               <p>

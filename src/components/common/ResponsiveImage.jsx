@@ -9,7 +9,7 @@ export default function ResponsiveImage({
 }) {
   if (!image) return null;
 
-  const resolvedAlt = alt || image.alt || 'Cummins Café dish';
+  const resolvedAlt = alt || image.alt || 'Cummins Corner Café dish';
 
   return (
     <picture className={`block h-full w-full ${className}`}>

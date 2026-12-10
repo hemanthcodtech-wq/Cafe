@@ -10,8 +10,8 @@ export default function Gallery() {
   return (
     <PageTransition>
       <SEO
-        title="Gallery | A Taste of Cummins Café — Cummins SA"
-        description="Browse photographs of breakfast, burgers, sandwiches, bakery favourites, coffee, freshly made pizzas and Cummins Café interior."
+        title="Gallery | A Taste of Cummins Corner Café — Cummins SA"
+        description="Browse photographs of breakfast, burgers, sandwiches, bakery favourites, coffee, freshly made pizzas and Cummins Corner Café interior."
         path="/gallery"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -23,7 +23,7 @@ export default function Gallery() {
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-4 sm:px-6 md:flex-row md:items-end lg:px-8">
           <div className="max-w-2xl">
             <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
-              Cummins Café Gallery
+              Cummins Corner Café Gallery
             </p>
             <RevealText
               as="h1"
@@ -31,7 +31,7 @@ export default function Gallery() {
               className="mt-2 font-display font-bold leading-[1.1] text-[#183D32]"
               style={{ fontSize: 'clamp(2.2rem, 4.2vw, 3.5rem)' }}
             >
-              A Taste of Cummins Café
+              A Taste of Cummins Corner Café
             </RevealText>
             <p className="mt-3 font-body text-base text-[#657068] sm:text-lg">
               Browse dishes from our kitchen—filter by category or tap any photograph for

@@ -23,8 +23,8 @@ export default function Bakery() {
   return (
     <PageTransition>
       <SEO
-        title="Bakery in Cummins | Pies, Sausage Rolls & Cornish Pasties — Cummins Café"
-        description="Enjoy Plain Pies, Flavour Pies, Bacon Sausage Rolls, Plain Sausage Rolls and Traditional Cornish Pasties at Cummins Café, 62 Bruce Terrace, Cummins SA."
+        title="Bakery in Cummins | Pies, Sausage Rolls & Cornish Pasties — Cummins Corner Café"
+        description="Enjoy Plain Pies, Flavour Pies, Bacon Sausage Rolls, Plain Sausage Rolls and Traditional Cornish Pasties at Cummins Corner Café, 62 Bruce Terrace, Cummins SA."
         path="/bakery"
         breadcrumbs={[
           { name: 'Home', path: '/' },

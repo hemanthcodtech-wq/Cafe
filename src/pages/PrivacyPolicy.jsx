@@ -6,8 +6,8 @@ export default function PrivacyPolicy() {
   return (
     <PageTransition>
       <SEO
-        title="Privacy Policy | Cummins Café"
-        description="Draft Privacy Policy for the Cummins Café website at 62 Bruce Terrace, Cummins SA 5631."
+        title="Privacy Policy | Cummins Corner Café"
+        description="Draft Privacy Policy for the Cummins Corner Café website at 62 Bruce Terrace, Cummins SA 5631."
         path="/privacy-policy"
         breadcrumbs={[
           { name: 'Home', path: '/' },

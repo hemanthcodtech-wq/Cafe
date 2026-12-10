@@ -23,7 +23,7 @@ function RouteLoader() {
       <div className="text-center">
         <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-[#DCE2D8] border-t-[#C6A15B]" />
         <p className="mt-3 font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#183D32]">
-          Loading Cummins Café
+          Loading Cummins Corner Café
         </p>
       </div>
     </div>

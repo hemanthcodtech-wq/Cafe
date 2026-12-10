@@ -1,5 +1,5 @@
 export const businessData = {
-  name: 'Cummins Café',
+  name: 'Cummins Corner Café',
   tagline: 'Dine • Eat • Relax',
   supportingTagline: 'Fresh Food • Great Coffee • Friendly Service',
   industry: 'Café, Restaurant, Bakery, Pizza and Takeaway Food',

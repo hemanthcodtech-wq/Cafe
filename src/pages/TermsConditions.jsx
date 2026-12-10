@@ -6,8 +6,8 @@ export default function TermsConditions() {
   return (
     <PageTransition>
       <SEO
-        title="Terms & Conditions | Cummins Café"
-        description="Draft Terms and Conditions for the Cummins Café website, menu pricing and trading hours."
+        title="Terms & Conditions | Cummins Corner Café"
+        description="Draft Terms and Conditions for the Cummins Corner Café website, menu pricing and trading hours."
         path="/terms-and-conditions"
         breadcrumbs={[
           { name: 'Home', path: '/' },

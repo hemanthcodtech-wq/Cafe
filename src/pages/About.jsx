@@ -24,8 +24,8 @@ export default function About() {
   return (
     <PageTransition>
       <SEO
-        title="About Us | Cummins Café — Country Hospitality in Cummins SA"
-        description="Learn about Cummins Café at 62 Bruce Terrace, Cummins SA. Serving freshly prepared breakfast, burgers, bakery favourites, coffee and pizza with friendly country service."
+        title="About Us | Cummins Corner Café — Country Hospitality in Cummins SA"
+        description="Learn about Cummins Corner Café at 62 Bruce Terrace, Cummins SA. Serving freshly prepared breakfast, burgers, bakery favourites, coffee and pizza with friendly country service."
         path="/about"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -38,7 +38,7 @@ export default function About() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
-              About Cummins Café
+              About Cummins Corner Café
             </p>
             <RevealText
               as="h1"
@@ -49,7 +49,7 @@ export default function About() {
               Fresh Food. Good Service. Great Moments.
             </RevealText>
             <p className="mt-5 font-body text-base leading-relaxed text-[#657068] sm:text-lg">
-              At Cummins Café, our goal is simple: to serve delicious food and make every visit
+              At Cummins Corner Café, our goal is simple: to serve delicious food and make every visit
               enjoyable.
             </p>
             <div className="mt-7 flex flex-wrap gap-3.5">

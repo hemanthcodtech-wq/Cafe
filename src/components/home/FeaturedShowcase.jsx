@@ -78,7 +78,7 @@ export default function FeaturedShowcase() {
 
       {/* Section 4 — Animated Marquee */}
       <div
-        aria-label="Cummins Café Highlights"
+        aria-label="Cummins Corner Café Highlights"
         data-dark-section="true"
         className="marquee-wrapper overflow-hidden border-y border-[#C6A15B]/30 bg-[#183D32] py-4 text-[#FAF7F0]"
       >

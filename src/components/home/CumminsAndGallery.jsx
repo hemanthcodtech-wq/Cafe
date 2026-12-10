@@ -58,7 +58,7 @@ export default function CumminsAndGallery() {
                 businesses and friendly country lifestyle.
               </p>
               <p>
-                Cummins Café is proud to provide a welcoming place for locals and visitors to enjoy
+                Cummins Corner Café is proud to provide a welcoming place for locals and visitors to enjoy
                 good food, great coffee and friendly service.
               </p>
             </div>
@@ -95,7 +95,7 @@ export default function CumminsAndGallery() {
             <SectionHeading
               align="left"
               eyebrow="Gallery"
-              title="A Taste of Cummins Café"
+              title="A Taste of Cummins Corner Café"
               description="Explore breakfast plates, burgers, bakery favourites, coffee, freshly made pizzas and café specials."
               editorial
             />

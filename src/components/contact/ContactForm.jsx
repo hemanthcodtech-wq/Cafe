@@ -69,7 +69,7 @@ export default function ContactForm() {
       setSubmitState({
         status: 'success',
         message:
-          'Thank you for getting in touch. Your message has been sent to the Cummins Café team.',
+          'Thank you for getting in touch. Your message has been sent to the Cummins Corner Café team.',
       });
       reset();
     } catch {
@@ -106,7 +106,7 @@ export default function ContactForm() {
           Send an Enquiry
         </p>
         <h2 className="mt-1 font-editorial text-2xl font-bold text-[#183D32] sm:text-3xl">
-          Message Cummins Café
+          Message Cummins Corner Café
         </h2>
       </div>
 
@@ -235,7 +235,7 @@ export default function ContactForm() {
           <textarea
             id="message"
             rows={5}
-            placeholder="Write your question about our menu, pizza availability, dietary needs or visiting Cummins Café..."
+            placeholder="Write your question about our menu, pizza availability, dietary needs or visiting Cummins Corner Café..."
             aria-invalid={Boolean(errors.message)}
             className={`${inputBase} resize-y ${errors.message ? 'border-rose-600' : 'border-[#DCE2D8] focus:border-[#C6A15B]'}`}
             {...register('message', {
@@ -261,7 +261,7 @@ export default function ContactForm() {
               })}
             />
             <span className="font-body text-xs leading-relaxed text-[#657068]">
-              I consent to Cummins Café using these details to respond to my enquiry in accordance
+              I consent to Cummins Corner Café using these details to respond to my enquiry in accordance
               with the Privacy Policy.
             </span>
           </label>

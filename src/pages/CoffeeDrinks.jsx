@@ -26,8 +26,8 @@ export default function CoffeeDrinks() {
   return (
     <PageTransition>
       <SEO
-        title="Coffee & Drinks | Cummins Café — Flat White, Latte, Iced Coffee & Shakes"
-        description="Enjoy Flat White, Latte, Cappuccino, Long Black, Mocha, Hot Chocolate, Chai Latte, Iced Coffee, Iced Chocolate and Thick Milkshakes at Cummins Café."
+        title="Coffee & Drinks | Cummins Corner Café — Flat White, Latte, Iced Coffee & Shakes"
+        description="Enjoy Flat White, Latte, Cappuccino, Long Black, Mocha, Hot Chocolate, Chai Latte, Iced Coffee, Iced Chocolate and Thick Milkshakes at Cummins Corner Café."
         path="/coffee-drinks"
         breadcrumbs={[
           { name: 'Home', path: '/' },

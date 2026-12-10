@@ -139,7 +139,7 @@ export default function Header() {
           <Link
             to="/"
             className="group flex shrink-0 items-center gap-2.5"
-            aria-label="Cummins Café Home"
+            aria-label="Cummins Corner Café Home"
           >
             <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#C6A15B]/40 bg-[#183D32] text-[#C6A15B] transition-transform duration-300 group-hover:scale-105">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -164,7 +164,7 @@ export default function Header() {
             </span>
             <span className="flex flex-col">
               <span className="font-display text-lg leading-none font-bold tracking-tight text-[#183D32] sm:text-xl">
-                Cummins Café
+                Cummins Corner Café
               </span>
               <span className="mt-1 font-nav text-[9px] font-semibold uppercase tracking-[0.24em] text-[#C6A15B]">
                 Dine • Eat • Relax

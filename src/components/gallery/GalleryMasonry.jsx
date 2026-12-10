@@ -80,7 +80,7 @@ export default function GalleryMasonry() {
           </h3>
           <p className="mt-2 font-body text-sm leading-relaxed text-[#657068]">
             Photographs for {selectedCategory} will appear here once supplied with permission by the
-            Cummins Café team.
+            Cummins Corner Café team.
           </p>
         </div>
       ) : (

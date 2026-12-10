@@ -48,7 +48,7 @@ export default function CafeMenu() {
     <PageTransition>
       <SEO
         title="Café Menu | Burgers, Schnitzels, Fish & Chips in Cummins SA"
-        description="Explore the Cummins Café menu: sandwiches, toasties, burgers, wraps, schnitzel packs, fish & seafood, yiros, hot chips, café specials and desserts."
+        description="Explore the Cummins Corner Café menu: sandwiches, toasties, burgers, wraps, schnitzel packs, fish & seafood, yiros, hot chips, café specials and desserts."
         path="/cafe-menu"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -62,7 +62,7 @@ export default function CafeMenu() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="min-w-0 lg:col-span-6">
             <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
-              Cummins Café Kitchen
+              Cummins Corner Café Kitchen
             </p>
             <RevealText
               as="h1"

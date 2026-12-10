@@ -13,8 +13,8 @@ export default function Home() {
   return (
     <PageTransition>
       <SEO
-        title="Cummins Café | Breakfast, Coffee, Pizza & Takeaway in Cummins SA"
-        description="Visit Cummins Café at 62 Bruce Terrace, Cummins SA. Enjoy all day breakfast, burgers, bakery favourites, coffee, hot meals and freshly made pizzas."
+        title="Cummins Corner Café | Breakfast, Coffee, Pizza & Takeaway in Cummins SA"
+        description="Visit Cummins Corner Café at 62 Bruce Terrace, Cummins SA. Enjoy all day breakfast, burgers, bakery favourites, coffee, hot meals and freshly made pizzas."
         path="/"
         breadcrumbs={[{ name: 'Home', path: '/' }]}
       />

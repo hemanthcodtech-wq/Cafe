@@ -92,20 +92,6 @@ export default function CoffeeAndPromise() {
           },
         });
       }
-      if (promiseGridRef.current) {
-        gsap.from('.promise-card', {
-          opacity: 0,
-          y: 20,
-          stagger: 0.06,
-          duration: 0.55,
-          ease: 'power2.out',
-          scrollTrigger: {
-            trigger: promiseGridRef.current,
-            start: 'top 86%',
-            once: true,
-          },
-        });
-      }
     });
     return () => ctx.revert();
   }, [prefersReduced, isDesktop]);

@@ -12,8 +12,8 @@ export default function Contact() {
   return (
     <PageTransition>
       <SEO
-        title="Contact Us | Cummins Café — 62 Bruce Terrace, Cummins SA 5631"
-        description="Get in touch with Cummins Café at 62 Bruce Terrace, Cummins SA 5631. Phone orders welcome on 08 8676 2011 or email cumminscafe9@gmail.com."
+        title="Contact Us | Cummins Corner Café — 62 Bruce Terrace, Cummins SA 5631"
+        description="Get in touch with Cummins Corner Café at 62 Bruce Terrace, Cummins SA 5631. Phone orders welcome on 08 8676 2011 or email cumminscafe9@gmail.com."
         path="/contact"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -25,7 +25,7 @@ export default function Contact() {
       <section className="paper-texture border-b border-[#DCE2D8] bg-[#FAF7F0] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="font-nav text-xs font-semibold uppercase tracking-[0.22em] text-[#C6A15B]">
-            Contact Cummins Café
+            Contact Cummins Corner Café
           </p>
           <RevealText
             as="h1"
@@ -36,7 +36,7 @@ export default function Contact() {
             We&apos;d Love to Hear From You!
           </RevealText>
           <p className="mt-4 max-w-2xl font-body text-base leading-relaxed text-[#657068] sm:text-lg">
-            Have a question about our menu, pizza availability or visiting Cummins Café? Get in
+            Have a question about our menu, pizza availability or visiting Cummins Corner Café? Get in
             touch with our friendly team. Phone orders welcome.
           </p>
 
@@ -112,7 +112,7 @@ export default function Contact() {
 
             <div className="overflow-hidden rounded-3xl border border-[#DCE2D8] bg-[#FFFFFF] shadow-sm">
               <iframe
-                title="Cummins Café Location Map"
+                title="Cummins Corner Café Location Map"
                 src={businessData.maps.embedUrl}
                 className="h-72 w-full border-0"
                 loading="lazy"

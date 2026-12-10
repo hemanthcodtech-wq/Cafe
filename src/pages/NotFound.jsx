@@ -8,8 +8,8 @@ export default function NotFound() {
   return (
     <PageTransition>
       <SEO
-        title="Page Not Found | Cummins Café"
-        description="The page you requested could not be found. Return to Cummins Café home or explore our menu."
+        title="Page Not Found | Cummins Corner Café"
+        description="The page you requested could not be found. Return to Cummins Corner Café home or explore our menu."
         path="/404"
       />
 
@@ -23,7 +23,7 @@ export default function NotFound() {
           </h1>
           <p className="mt-4 font-body text-base leading-relaxed text-[#657068]">
             The page you&apos;re looking for isn&apos;t here—but fresh food, great coffee and
-            friendly service are waiting back at Cummins Café.
+            friendly service are waiting back at Cummins Corner Café.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
             <MagneticButton to="/" variant="primary">

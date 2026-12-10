@@ -28,7 +28,7 @@ export default function FaqFindUsCta() {
       <section className="paper-texture bg-[#FAF7F0] py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            eyebrow="Visit Cummins Café"
+            eyebrow="Visit Cummins Corner Café"
             title="Come Dine, Eat & Relax With Us"
             editorial
             showDivider
@@ -38,7 +38,7 @@ export default function FaqFindUsCta() {
             {/* Map Embed */}
             <div className="min-w-0 min-h-[320px] overflow-hidden rounded-3xl border border-[#DCE2D8] bg-[#F0EEE5] sm:min-h-[360px] lg:col-span-6">
               <iframe
-                title="Cummins Café Google Maps Location"
+                title="Cummins Corner Café Google Maps Location"
                 src={businessData.maps.embedUrl}
                 className="h-full min-h-[320px] w-full border-0 sm:min-h-[360px]"
                 loading="lazy"

@@ -48,8 +48,8 @@ export default function Menu() {
   return (
     <PageTransition>
       <SEO
-        title="Our Menu | Cummins Café — Breakfast, Burgers, Bakery, Coffee & Pizza"
-        description="Browse the complete Cummins Café menu with AUD pricing for all day breakfast, sandwiches, burgers, wraps, schnitzels, seafood, bakery favourites, coffee and pizza."
+        title="Our Menu | Cummins Corner Café — Breakfast, Burgers, Bakery, Coffee & Pizza"
+        description="Browse the complete Cummins Corner Café menu with AUD pricing for all day breakfast, sandwiches, burgers, wraps, schnitzels, seafood, bakery favourites, coffee and pizza."
         path="/menu"
         includeMenuSchema
         breadcrumbs={[

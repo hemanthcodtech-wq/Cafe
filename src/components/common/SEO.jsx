@@ -11,10 +11,10 @@ export default function SEO({
   includeMenuSchema = false,
 }) {
   const canonicalUrl = `${businessData.siteUrl}${path}`;
-  const fullTitle = title || 'Cummins Café | Breakfast, Coffee, Pizza & Takeaway in Cummins SA';
+  const fullTitle = title || 'Cummins Corner Café | Breakfast, Coffee, Pizza & Takeaway in Cummins SA';
   const metaDesc =
     description ||
-    'Visit Cummins Café at 62 Bruce Terrace, Cummins SA. Enjoy all day breakfast, burgers, bakery favourites, coffee, hot meals and freshly made pizzas.';
+    'Visit Cummins Corner Café at 62 Bruce Terrace, Cummins SA. Enjoy all day breakfast, burgers, bakery favourites, coffee, hot meals and freshly made pizzas.';
 
   const localBusinessSchema = {
     '@context': 'https://schema.org',
@@ -68,7 +68,7 @@ export default function SEO({
     ? {
         '@context': 'https://schema.org',
         '@type': 'Menu',
-        name: 'Cummins Café Menu',
+        name: 'Cummins Corner Café Menu',
         url: `${businessData.siteUrl}/menu`,
         hasMenuSection: [
           ...menuCategories.map((cat) => ({

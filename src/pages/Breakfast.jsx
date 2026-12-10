@@ -33,8 +33,8 @@ export default function Breakfast() {
   return (
     <PageTransition>
       <SEO
-        title="Breakfast in Cummins | All Day Breakfast Menu — Cummins Café"
-        description="Start your morning with All Day Breakfast at Cummins Café, 62 Bruce Terrace, Cummins SA. Bacon & eggs, Big Country Breakfast, Eggs Benedict, pancakes and coffee."
+        title="Breakfast in Cummins | All Day Breakfast Menu — Cummins Corner Café"
+        description="Start your morning with All Day Breakfast at Cummins Corner Café, 62 Bruce Terrace, Cummins SA. Bacon & eggs, Big Country Breakfast, Eggs Benedict, pancakes and coffee."
         path="/breakfast"
         breadcrumbs={[
           { name: 'Home', path: '/' },
